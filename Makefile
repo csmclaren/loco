@@ -187,12 +187,3 @@ README.md: \
 		--to gfm \
 		--wrap none \
 		docs/src/README.md
-
-.PHONY: set-permissions
-set-permissions:
-	find . -type d -exec chmod 755 {} +
-	find . -type f -exec chmod 644 {} +
-
-.PHONY: set-timestamps
-set-timestamps:
-	find . -path './.git' -prune -o -path './dist' -prune -o -exec touch {} +
