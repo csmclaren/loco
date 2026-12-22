@@ -219,6 +219,12 @@ FMT-STR is a format string, followed by ARGS as in \"format\"."
     (list ,@(mapcar (lambda (var) `(loco--format-var ,var)) vars))
     ", "))
 
+;; which-key
+
+(declare-function which-key--hide-popup "which-key")
+
+(defvar which-key-this-command-keys-function)
+
 ;; Keymaps
 
 (defvar loco-mode-keymap (make-sparse-keymap)
@@ -499,7 +505,10 @@ VALIDATE          If non-nil, validate all keys used by this function
                       (prog1
                         (seq-elt kseq 0)
                         (setq kseq (seq-drop kseq 1)))
-                    (read-event prompt-str)))
+                    (let ((this-command nil)
+                          (which-key-this-command-keys-function
+                            (lambda () kseq-t)))
+                      (read-event prompt-str))))
              (e-p ; the processed event
                   nil))
 
@@ -658,6 +667,9 @@ VALIDATE          If non-nil, validate all keys used by this function
                        (loco--format-vars kseq am-expanded am-open kseq-o
                                           kseq-p kseq-t
                                           mod-a mod-c mod-h mod-m mod-s))
+
+            (unless (or (keymapp binding) (eq binding t))
+              (loco--hide-which-key-popup))
 
             (cond
               ((commandp binding)
@@ -1606,6 +1618,15 @@ element, otherwise return nil."
   "Return t if STR is a string of length 1."
 
   (and (stringp str) (eq (length str) 1)))
+
+;; which-key
+;; Private functions
+;; Low-level (no use of global variables declared herein)
+
+(defun loco--hide-which-key-popup ()
+  "Hide the popup shown by `which-key-mode', if any."
+  (when (bound-and-true-p which-key-mode)
+    (which-key--hide-popup)))
 
 ;; Provision this feature
 

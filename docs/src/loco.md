@@ -300,6 +300,12 @@ This command reads key sequences directly, without leveraging Loco, but Loco pro
 
 For purposes of describing a key sequence, when Loco is enabled in the current buffer, use <kbd>C-h S-&lt;return&gt;</kbd> to activate Loco. Then enter a key sequence, and Loco will describe the command to which it is bound.
 
+### Working with which-key
+
+[which-key](https://elpa.gnu.org/packages/which-key.html) shows the keys that can follow an incomplete key sequence. When `which-key-mode` is enabled, it also does this for key sequences entered using Loco. It is included with Emacs 30 and later. For earlier versions of Emacs, install version 3.6.2 or later from GNU ELPA.
+
+While Loco is reading a key sequence, <kbd>C-h</kbd> lists the key bindings that can follow in a help buffer. It does not show the next page of which-key.
+
 ### Standard configurations
 
 A standard configuration is a named set of keys and behaviours for activating Loco and entering key sequences to execute or describe the commands to which they are bound. Eleven such configurations are included in Loco.
