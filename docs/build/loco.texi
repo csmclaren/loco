@@ -35,7 +35,7 @@ Loco is a library and minor mode to help you enter complex key sequences with ea
 @chapter Table of contents
 @itemize
 @item
-@ref{Examples using the default configuration,,Examples using the default configuration}
+@ref{Examples using the default configuration,,Examples (using the default configuration)}
 @itemize
 @end itemize
 
@@ -50,7 +50,7 @@ Loco is a library and minor mode to help you enter complex key sequences with ea
 @end itemize
 
 @item
-@ref{Keys key sequences and commands,,Keys key sequences and commands}
+@ref{Keys key sequences and commands,,Keys@comma{} key sequences@comma{} and commands}
 @itemize
 @end itemize
 
@@ -76,12 +76,12 @@ Loco is a library and minor mode to help you enter complex key sequences with ea
 @ref{Entering key sequences,,Entering key sequences}
 @itemize
 @item
-@ref{Normal operation ie when the Assist Menu is closed,,Normal operation ie when the Assist Menu is closed}
+@ref{Normal operation ie when the Assist Menu is closed,,Normal operation (i.e.@comma{} when the Assist Menu is closed)}
 @itemize
 @end itemize
 
 @item
-@ref{Assisted operation ie when the Assist Menu is open,,Assisted operation ie when the Assist Menu is open}
+@ref{Assisted operation ie when the Assist Menu is open,,Assisted operation (i.e.@comma{} when the Assist Menu is open)}
 @itemize
 @end itemize
 
@@ -111,6 +111,11 @@ Loco is a library and minor mode to help you enter complex key sequences with ea
 
 @item
 @ref{Describing commands,,Describing commands}
+@itemize
+@end itemize
+
+@item
+@ref{Working with which-key,,Working with which-key}
 @itemize
 @end itemize
 
@@ -363,6 +368,7 @@ To help solve this problem, Loco extends the idea of composing key sequences fro
 * Enabling and disabling Loco::
 * The default configuration::
 * Describing commands::
+* Working with which-key::
 * Standard configurations::
 * Repeating commands::
 * Working with physical modifier keys::
@@ -652,6 +658,12 @@ This command reads key sequences directly, without leveraging Loco, but Loco pro
 
 For purposes of describing a key sequence, when Loco is enabled in the current buffer, use @kbd{C-h S-<return>} to activate Loco. Then enter a key sequence, and Loco will describe the command to which it is bound.
 
+@node Working with which-key
+@section Working with which-key
+@uref{https://elpa.gnu.org/packages/which-key.html,which-key} shows the keys that can follow an incomplete key sequence. When @code{which-key-mode} is enabled, it also does this for key sequences entered using Loco. It is included with Emacs 30 and later. For earlier versions of Emacs, install version 3.6.2 or later from GNU ELPA.
+
+While Loco is reading a key sequence, @kbd{C-h} lists the key bindings that can follow in a help buffer. It does not show the next page of which-key.
+
 @node Standard configurations
 @section Standard configurations
 A standard configuration is a named set of keys and behaviours for activating Loco and entering key sequences to execute or describe the commands to which they are bound. Eleven such configurations are included in Loco.
@@ -669,7 +681,9 @@ These allow one to use Loco beyond what is provided by the default configuration
 @subsection Details
 @itemize
 @item
-@code{shift‑return‑jk}
+@example
+shift‑return‑jk
+@end example
 
 This is the default configuration, described @ref{The default configuration,,above}.
 
@@ -723,7 +737,9 @@ The Assist Menu displays itself according to the keys as you've configured them.
 Note that, by default, the Assist Menu also reserves @kbd{A} @kbd{C} @kbd{H} @kbd{M} and @kbd{S} as the @ref{Persistent keys,,persistent} versions of @kbd{a} @kbd{c} @kbd{h} @kbd{m} and @kbd{s}, respectively. None of the persistent versions of these keys are removed from these configurations, so there does remain a means to toggle @kbd{Control} and @kbd{Meta} from the Assist Menu if desired.
 @end quotation
 @item
-@code{control‑jk}
+@example
+control‑jk
+@end example
 
 Activation keys can also function as modifiers, allowing you to both activate Loco and set a pending modifier with a single key.
 
@@ -736,7 +752,9 @@ Entering key sequences is similar to @code{shift‑return‑jk}, @code{control�
 As per @ref{Working with physical modifier keys,,Working with physical modifier keys}, Loco is happy to merge any modified keys with any pending modifiers. When activating Loco with a key that is similar to the keys required to toggle pending modifiers, accidentally holding any physical modifier key past its intended key may modify subsequent keys, resulting in a key sequence bound to a different command that intended. Stripping modifiers from keys allows for some forgiveness when typing quickly, to ensure the modifiers aren't incorrectly applied to the wrong keys.
 
 @item
-@code{super‑jk}
+@example
+super‑jk
+@end example
 
 This configuration is similar to @code{control‑jk}, but uses different modifier keys for activation.
 
@@ -747,7 +765,9 @@ For purposes of describing a key sequence, @kbd{C-h s-j} activates Loco with @kb
 Entering key sequences is similar to @code{shift‑return‑jk}, @code{control‑return‑jk}, and @code{super‑return‑jk}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk}.
 
 @item
-@code{control‑cp}
+@example
+control‑cp
+@end example
 
 In this configuration, @kbd{C-,} and @kbd{C-.} both activate Loco to read a key sequence and execute the command to which it is bound, but @kbd{C-,} activates Loco with @kbd{Control} pending and @kbd{C-.} with @kbd{Meta} pending.
 
@@ -756,7 +776,9 @@ For purposes of describing a key sequence, @kbd{C-h C-,} activates Loco with @kb
 Entering key sequences is similar to @code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk} and @code{super-jk}.
 
 @item
-@code{super‑cp}
+@example
+super‑cp
+@end example
 
 In this configuration, @kbd{s-,} and @kbd{s-.} both activate Loco to read a key sequence and execute the command to which it is bound, but @kbd{s-,} activates Loco with @kbd{Control} pending and @kbd{s-.} with @kbd{Meta} pending.
 
@@ -765,7 +787,9 @@ For purposes of describing a key sequence, @kbd{C-h s-,} activates Loco with @kb
 Entering key sequences is similar to @code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk}, @code{super-jk}, and @code{control-cp}.
 
 @item
-@code{double-tap‑cp}
+@example
+double-tap‑cp
+@end example
 
 Activation keys can avoid modifiers completely, allowing you use Loco without using any physical modifier keys.
 

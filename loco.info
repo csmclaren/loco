@@ -1,4 +1,4 @@
-This is loco.info, produced by makeinfo version 7.2 from loco.texi.
+This is loco.info, produced by makeinfo version 7.3 from loco.texi.
 
 INFO-DIR-SECTION Emacs
 START-INFO-DIR-ENTRY
@@ -31,14 +31,14 @@ File: loco.info,  Node: Table of contents,  Next: Introduction,  Prev: Top,  Up:
 1 Table of contents
 *******************
 
-   • *note Examples using the default configuration: Examples using the
-     default configuration.
+   • *note Examples (using the default configuration): Examples using
+     the default configuration.
 
    • *note From MELPA: From MELPA.
 
    • *note From source: From source.
 
-   • *note Keys key sequences and commands: Keys key sequences and
+   • *note Keys, key sequences, and commands: Keys key sequences and
      commands.
 
    • *note How Loco is different: How Loco is different.
@@ -49,11 +49,13 @@ File: loco.info,  Node: Table of contents,  Next: Introduction,  Prev: Top,  Up:
         • *note Activating Loco: Activating Loco.
 
         • *note Entering key sequences: Entering key sequences.
-             • *note Normal operation ie when the Assist Menu is closed:
-               Normal operation ie when the Assist Menu is closed.
+             • *note Normal operation (i.e., when the Assist Menu is
+               closed): Normal operation ie when the Assist Menu is
+               closed.
 
-             • *note Assisted operation ie when the Assist Menu is open:
-               Assisted operation ie when the Assist Menu is open.
+             • *note Assisted operation (i.e., when the Assist Menu is
+               open): Assisted operation ie when the Assist Menu is
+               open.
 
              • *note Rock and roll: Rock and roll.
 
@@ -67,6 +69,8 @@ File: loco.info,  Node: Table of contents,  Next: Introduction,  Prev: Top,  Up:
                translations.
 
    • *note Describing commands: Describing commands.
+
+   • *note Working with which-key: Working with which-key.
 
    • *note Standard configurations: Standard configurations.
         • *note Details::
@@ -329,6 +333,7 @@ File: loco.info,  Node: Usage,  Next: Author and copyright,  Prev: Background,  
 * Enabling and disabling Loco::
 * The default configuration::
 * Describing commands::
+* Working with which-key::
 * Standard configurations::
 * Repeating commands::
 * Working with physical modifier keys::
@@ -591,7 +596,7 @@ Typed Key Sequence       Translated Key Sequence   Command
 ‘j k l l’ or ‘k j l l’   ‘C-M-l’                   ‘reposition-window’
 
 
-File: loco.info,  Node: Describing commands,  Next: Standard configurations,  Prev: The default configuration,  Up: Usage
+File: loco.info,  Node: Describing commands,  Next: Working with which-key,  Prev: The default configuration,  Up: Usage
 
 5.3 Describing commands
 =======================
@@ -611,9 +616,25 @@ current buffer, use ‘C-h S-<return>’ to activate Loco.  Then enter a key
 sequence, and Loco will describe the command to which it is bound.
 
 
-File: loco.info,  Node: Standard configurations,  Next: Repeating commands,  Prev: Describing commands,  Up: Usage
+File: loco.info,  Node: Working with which-key,  Next: Standard configurations,  Prev: Describing commands,  Up: Usage
 
-5.4 Standard configurations
+5.4 Working with which-key
+==========================
+
+which-key (https://elpa.gnu.org/packages/which-key.html) shows the keys
+that can follow an incomplete key sequence.  When ‘which-key-mode’ is
+enabled, it also does this for key sequences entered using Loco.  It is
+included with Emacs 30 and later.  For earlier versions of Emacs,
+install version 3.6.2 or later from GNU ELPA.
+
+While Loco is reading a key sequence, ‘C-h’ lists the key bindings that
+can follow in a help buffer.  It does not show the next page of
+which-key.
+
+
+File: loco.info,  Node: Standard configurations,  Next: Repeating commands,  Prev: Working with which-key,  Up: Usage
+
+5.5 Standard configurations
 ===========================
 
 A standard configuration is a named set of keys and behaviours for
@@ -639,10 +660,10 @@ configurations (‘shift-return-jk’).
 
 File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
 
-5.4.1 Details
+5.5.1 Details
 -------------
 
-   • ‘shift‑return‑jk’
+   •      shift‑return‑jk
 
      This is the default configuration, described *note above: The
      default configuration.
@@ -715,7 +736,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
           the persistent versions of these keys are removed from these
           configurations, so there does remain a means to toggle
           ‘Control’ and ‘Meta’ from the Assist Menu if desired.
-   • ‘control‑jk’
+   •      control‑jk
 
      Activation keys can also function as modifiers, allowing you to
      both activate Loco and set a pending modifier with a single key.
@@ -742,7 +763,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      keys allows for some forgiveness when typing quickly, to ensure the
      modifiers aren't incorrectly applied to the wrong keys.
 
-   • ‘super‑jk’
+   •      super‑jk
 
      This configuration is similar to ‘control‑jk’, but uses different
      modifier keys for activation.
@@ -760,7 +781,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      will also strip all modifiers from any key that it reads, similar
      to ‘control‑jk’.
 
-   • ‘control‑cp’
+   •      control‑cp
 
      In this configuration, ‘C-,’ and ‘C-.’ both activate Loco to read a
      key sequence and execute the command to which it is bound, but
@@ -775,7 +796,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      will also strip all modifiers from any key that it reads, similar
      to ‘control‑jk’ and ‘super-jk’.
 
-   • ‘super‑cp’
+   •      super‑cp
 
      In this configuration, ‘s-,’ and ‘s-.’ both activate Loco to read a
      key sequence and execute the command to which it is bound, but
@@ -790,7 +811,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      will also strip all modifiers from any key that it reads, similar
      to ‘control‑jk’, ‘super-jk’, and ‘control-cp’.
 
-   • ‘double-tap‑cp’
+   •      double-tap‑cp
 
      Activation keys can avoid modifiers completely, allowing you use
      Loco without using any physical modifier keys.
@@ -870,7 +891,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
 
 File: loco.info,  Node: Summary,  Prev: Details,  Up: Standard configurations
 
-5.4.2 Summary
+5.5.2 Summary
 -------------
 
 Name                  Activate                                            Apply ‘Control’   Apply ‘Meta’   O     E & C S   DT
@@ -895,7 +916,7 @@ Name                  Activate                                            Apply 
 
 File: loco.info,  Node: Repeating commands,  Next: Working with physical modifier keys,  Prev: Standard configurations,  Up: Usage
 
-5.5 Repeating commands
+5.6 Repeating commands
 ======================
 
 One advantage of using physical modifier keys is that once held, the
@@ -912,7 +933,7 @@ recommended.
 
 File: loco.info,  Node: Working with physical modifier keys,  Next: Considerations when using a terminal,  Prev: Repeating commands,  Up: Usage
 
-5.6 Working with physical modifier keys
+5.7 Working with physical modifier keys
 =======================================
 
 While Loco aims to replace the need for physical modifier keys, there
@@ -927,7 +948,7 @@ pending modifiers.
 
 File: loco.info,  Node: Considerations when using a terminal,  Next: Customization,  Prev: Working with physical modifier keys,  Up: Usage
 
-5.7 Considerations when using a terminal
+5.8 Considerations when using a terminal
 ========================================
 
 In a GUI environment, applications receive key events directly from the
@@ -980,7 +1001,7 @@ only standard configurations guaranteed to work in terminals.
 
 File: loco.info,  Node: Customization,  Prev: Considerations when using a terminal,  Up: Usage
 
-5.8 Customization
+5.9 Customization
 =================
 
      Some of this section assumes the reader has basic experience with
@@ -996,7 +1017,7 @@ File: loco.info,  Node: Customization,  Prev: Considerations when using a termin
 
 File: loco.info,  Node: Using the "Easy Customization Interface",  Next: Mapping Caps Lock to Control,  Up: Customization
 
-5.8.1 Using the "Easy Customization Interface"
+5.9.1 Using the "Easy Customization Interface"
 ----------------------------------------------
 
 The Easy Customization Interface
@@ -1019,7 +1040,7 @@ Lisp as well.
 
 File: loco.info,  Node: Mapping Caps Lock to Control,  Next: Going further,  Prev: Using the "Easy Customization Interface",  Up: Customization
 
-5.8.2 Mapping Caps Lock to Control
+5.9.2 Mapping Caps Lock to Control
 ----------------------------------
 
 ‘S-<return>’ is easy to press, but it would be easier still to be able
@@ -1054,7 +1075,7 @@ mapping ‘Caps Lock’ to ‘Control’ is possible without third-party tools:
 
 File: loco.info,  Node: Going further,  Prev: Mapping Caps Lock to Control,  Up: Customization
 
-5.8.3 Going further
+5.9.3 Going further
 -------------------
 
 With only a few lines of code, you can specify the key sequences to
@@ -1110,39 +1131,40 @@ as these.
 Tag Table:
 Node: Top188
 Node: Table of contents494
-Node: Introduction2595
-Node: Examples using the default configuration4960
-Node: Installation6113
-Node: From MELPA6275
-Node: From source7539
-Node: Background8597
-Node: Keys key sequences and commands8779
-Node: How Loco is different10493
-Node: Usage11431
-Node: Enabling and disabling Loco11785
-Node: The default configuration13858
-Node: Activating Loco14232
-Node: Entering key sequences14948
-Node: Normal operation ie when the Assist Menu is closed17610
-Node: Assisted operation ie when the Assist Menu is open18906
-Node: Rock and roll20458
-Node: Persistent keys21243
-Node: Typical key sequences and their translations22104
-Node: More difficult key sequences and their translations22895
-Node: Describing commands24220
-Node: Standard configurations25045
-Node: Details25926
-Node: Summary36733
-Node: Repeating commands38979
-Node: Working with physical modifier keys39641
-Node: Considerations when using a terminal40279
-Node: Customization43054
-Node: Using the "Easy Customization Interface"43450
-Node: Mapping Caps Lock to Control44456
-Node: Going further46008
-Node: Author and copyright46938
-Node: License47189
-Node: Colophon47476
+Node: Introduction2701
+Node: Examples using the default configuration5066
+Node: Installation6219
+Node: From MELPA6381
+Node: From source7645
+Node: Background8703
+Node: Keys key sequences and commands8885
+Node: How Loco is different10599
+Node: Usage11537
+Node: Enabling and disabling Loco11918
+Node: The default configuration13991
+Node: Activating Loco14365
+Node: Entering key sequences15081
+Node: Normal operation ie when the Assist Menu is closed17743
+Node: Assisted operation ie when the Assist Menu is open19039
+Node: Rock and roll20591
+Node: Persistent keys21376
+Node: Typical key sequences and their translations22237
+Node: More difficult key sequences and their translations23028
+Node: Describing commands24353
+Node: Working with which-key25177
+Node: Standard configurations25837
+Node: Details26721
+Node: Summary37522
+Node: Repeating commands39768
+Node: Working with physical modifier keys40430
+Node: Considerations when using a terminal41068
+Node: Customization43843
+Node: Using the "Easy Customization Interface"44239
+Node: Mapping Caps Lock to Control45245
+Node: Going further46797
+Node: Author and copyright47727
+Node: License47978
+Node: Colophon48265
 
 End Tag Table
 
