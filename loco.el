@@ -549,7 +549,7 @@ VALIDATE          If non-nil, validate all keys used by this function
                     (setq action 'accept mod-a (not mod-a)))
                   ;; toggle C- and close the assist menu
                   ((eq e-o key-am-mod-c-cl)
-                    (setq action 'accept am-open nil) mod-c (not mod-c))
+                    (setq action 'accept am-open nil mod-c (not mod-c)))
                   ;; toggle C-
                   ((eq e-o key-am-mod-c-op)
                     (setq action 'accept mod-c (not mod-c)))
