@@ -1,3 +1,11 @@
+PANDOC_TOOLS_ROOT ?= ../pandoc-tools
+PANDOC_TOOLS_VERSION := 0.3.0
+PANDOC_TOOLS_FOUND := $(shell cat $(PANDOC_TOOLS_ROOT)/VERSION 2>/dev/null)
+
+ifneq ($(PANDOC_TOOLS_FOUND),$(PANDOC_TOOLS_VERSION))
+$(error pandoc-tools $(PANDOC_TOOLS_VERSION) is required in $(PANDOC_TOOLS_ROOT) (found: $(or $(PANDOC_TOOLS_FOUND),none)); clone it there at tag v$(PANDOC_TOOLS_VERSION), or set PANDOC_TOOLS_ROOT to its folder)
+endif
+
 include meta.mk
 export NAME REF REPOSITORY_URL VERSION
 
@@ -29,8 +37,9 @@ ZIP := zip -X
 
 ZERO_TIMESTAMP := 197001010000
 
-FILTER_DIR := tools/pandoc-tools/filters
-TEMPLATE_DIR := tools/pandoc-tools/templates
+CSS := $(PANDOC_TOOLS_ROOT)/css/default.css
+FILTER_DIR := $(PANDOC_TOOLS_ROOT)/filters
+TEMPLATE_DIR := $(PANDOC_TOOLS_ROOT)/templates
 
 .DELETE_ON_ERROR:
 
@@ -51,7 +60,7 @@ check-emacs:
 .PHONY: check-headers
 check-headers: | check-emacs
 	FILE=$(NAME).el URL=$(REPOSITORY_URL) VERSION=$(VERSION) \
-		emacs -Q --batch -l lisp-mnt -l tools/check-headers.el
+		emacs -Q --batch -l lisp-mnt -l check-headers.el
 
 .PHONY: check-makeinfo
 check-makeinfo:
@@ -87,18 +96,17 @@ dist-docs: dist/.stamps/docs.sha256
 dist/.stamps/docs.sha256: \
 	$(wildcard $(FILTER_DIR)/*) \
 	$(wildcard $(TEMPLATE_DIR)/*) \
-	docs/src/$(NAME).md \
-	tools/pandoc-tools/css/default.css | check-pandoc
+	$(CSS) \
+	docs/src/$(NAME).md | check-pandoc
 	@mkdir -p $(@D)
 	@mkdir -p dist/docs/
-	cp tools/pandoc-tools/css/default.css dist/docs/$(NAME)-$(VERSION).css
 	pandoc \
+		--css $(CSS) \
+		--embed-resources \
 		--from gfm \
-		--lua-filter=$(FILTER_DIR)/link-stylesheet.lua \
 		--lua-filter=$(FILTER_DIR)/process-github-links.lua \
 		--lua-filter=$(FILTER_DIR)/replace.lua \
 		--lua-filter=$(FILTER_DIR)/toc.lua \
-		--metadata filter_link_stylesheet_fpath=$(NAME)-$(VERSION).css \
 		--metadata filter_process_github_links.ref=$(REF) \
 		--metadata filter_process_github_links.repo=$(NAME) \
 		--metadata name=$(NAME) \
