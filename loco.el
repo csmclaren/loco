@@ -42,9 +42,6 @@
 (defconst loco-cp-black-right-pointing-triangle
           ?▶ "Unicode 25B6 BLACK RIGHT-POINTING TRIANGLE.")
 
-(defconst loco-cp-tram-car
-          ?🚋 "Unicode 1F68B TRAM CAR.")
-
 ;; Customizations
 
 (defgroup loco
