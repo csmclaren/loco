@@ -496,7 +496,7 @@ Terminal emulators are designed to mimic the behaviour of older physical termina
 
 By translating simple key sequences into complex ones, Loco can avoid the above limitations.
 
-Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, <kbd>S-&lt;return&gt;</kbd>. `control-jk` and `double-tap-cp` are the only standard configurations guaranteed to work in terminals.
+Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, <kbd>S-&lt;return&gt;</kbd>. `control-jk` and `double-tap-cp` are the only standard configurations guaranteed to work in terminals. Both strip all modifiers from any key that they read, except <kbd>TAB</kbd>, <kbd>RET</kbd>, and <kbd>ESC</kbd>, which terminals send as control characters.
 
 ### Customization
 

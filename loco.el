@@ -361,7 +361,8 @@ STRIP             If non-nil, this function should strip all modifiers
                   accidentally held down longer than necessary.  If nil,
                   modifiers are maintained.  In this case, Loco will (properly)
                   merge any modifiers on a key with the set of pending
-                  modifiers.
+                  modifiers.  In a terminal, TAB, RET, and ESC are never
+                  stripped.
                   Default: nil
 
 VALIDATE          If non-nil, validate all keys used by this function
@@ -518,7 +519,10 @@ VALIDATE          If non-nil, validate all keys used by this function
         ;; process event
 
         (when e-o
-          (when strip
+          ;; NOTE In a terminal, TAB, RET, and ESC cannot be distinguished from
+          ;; C-i, C-m, and C-[, and ESC also begins the arrow and function keys.
+          (when (and strip
+                     (or (display-graphic-p) (not (memq e-o '(?\t ?\r ?\e)))))
             (setq e-o (loco--remove-modifiers e-o t t t t t nil)))
           (let ((action nil))
             (if am-open

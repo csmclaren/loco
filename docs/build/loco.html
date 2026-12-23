@@ -830,7 +830,7 @@ padding: 0;
 <li><p>Other modifier keys, and keys without ASCII equivalents (for example, the arrow and function keys), are either encoded as character sequences beginning with the <kbd>ESC</kbd> character or not sent to terminal applications at all. Interpreting these sequences can be less reliable, especially for complex combinations involving multiple modifiers.</p></li>
 </ul>
 <p>By translating simple key sequences into complex ones, Loco can avoid the above limitations.</p>
-<p>Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, <kbd>S-&lt;return&gt;</kbd>. <code>control-jk</code> and <code>double-tap-cp</code> are the only standard configurations guaranteed to work in terminals.</p>
+<p>Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, <kbd>S-&lt;return&gt;</kbd>. <code>control-jk</code> and <code>double-tap-cp</code> are the only standard configurations guaranteed to work in terminals. Both strip all modifiers from any key that they read, except <kbd>TAB</kbd>, <kbd>RET</kbd>, and <kbd>ESC</kbd>, which terminals send as control characters.</p>
 <h3 id="customization">Customization</h3>
 <blockquote>
 <p>Some of this section assumes the reader has basic experience with <a href="https://www.gnu.org/software/emacs/manual/html_node/eintr/">Emacs Lisp</a>.</p>

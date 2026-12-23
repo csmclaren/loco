@@ -926,7 +926,9 @@ the above limitations.
 Note that even the default configuration may not work perfectly in all
 terminals, as certain terminal emulators will not recognize its
 activation key, ‘S-<return>’.  ‘control-jk’ and ‘double-tap-cp’ are the
-only standard configurations guaranteed to work in terminals.
+only standard configurations guaranteed to work in terminals.  Both
+strip all modifiers from any key that they read, except ‘TAB’, ‘RET’,
+and ‘ESC’, which terminals send as control characters.
 
 
 File: loco.info,  Node: Customization,  Prev: Considerations when using a terminal,  Up: Usage
@@ -1087,13 +1089,13 @@ Node: Summary35154
 Node: Repeating commands37364
 Node: Working with physical modifier keys38026
 Node: Considerations when using a terminal38664
-Node: Customization41439
-Node: Using the "Easy Customization Interface"41835
-Node: Mapping Caps Lock to Control42841
-Node: Going further44393
-Node: Author and copyright45325
-Node: License45576
-Node: Colophon45852
+Node: Customization41582
+Node: Using the "Easy Customization Interface"41978
+Node: Mapping Caps Lock to Control42984
+Node: Going further44536
+Node: Author and copyright45468
+Node: License45719
+Node: Colophon45995
 
 End Tag Table
 

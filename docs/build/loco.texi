@@ -856,7 +856,7 @@ Other modifier keys, and keys without ASCII equivalents (for example, the arrow 
 
 By translating simple key sequences into complex ones, Loco can avoid the above limitations.
 
-Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, @kbd{S-<return>}. @code{control-jk} and @code{double-tap-cp} are the only standard configurations guaranteed to work in terminals.
+Note that even the default configuration may not work perfectly in all terminals, as certain terminal emulators will not recognize its activation key, @kbd{S-<return>}. @code{control-jk} and @code{double-tap-cp} are the only standard configurations guaranteed to work in terminals. Both strip all modifiers from any key that they read, except @kbd{TAB}, @kbd{RET}, and @kbd{ESC}, which terminals send as control characters.
 
 @node Customization
 @section Customization
