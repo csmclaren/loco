@@ -47,8 +47,6 @@ This project includes a user manual which includes information on how to install
 The user manual is available here, in various formats:
 
 - [HTML](docs/build/loco.html)
-- [HTML (.tar.gz)](https://github.com/csmclaren/loco/releases/download/v0.2.5/loco-0.2.5-docs.tar.gz)
-- [HTML (.zip)](https://github.com/csmclaren/loco/releases/download/v0.2.5/loco-0.2.5-docs.zip)
 - [Info](loco.info)
 - [Markdown](docs/build/loco.md)
 
