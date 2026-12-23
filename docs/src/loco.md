@@ -1,7 +1,8 @@
 ---
 dircategory: 'Emacs'
 direntry: '\* Loco: (loco).                 Enter complex key sequences with ease!'
-filter_toc_exclude_pattern: 'table%-of%-contents'
+filter_toc:
+  exclude_pattern: 'table%-of%-contents'
 title: 'Loco'
 ---
 
