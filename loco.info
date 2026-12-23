@@ -834,7 +834,7 @@ Name                  Activate                                            Apply 
 ‘super-return-cp’     ‘s‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
 ‘control-jk’          ‘C‑j’ and apply ‘Control’, ‘C‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
 ‘super-jk’            ‘s‑j’ and apply ‘Control’, ‘s‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
-‘control-cp’          ‘C‑,’ and apply ‘Control’, ‘C‑,’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
+‘control-cp’          ‘C‑,’ and apply ‘Control’, ‘C‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
 ‘super-cp’            ‘s‑,’ and apply ‘Control’, ‘s‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
 ‘double-tap-cp’       ‘,’ and apply ‘Control’, ‘.’ and apply ‘Meta’       ‘,’               ‘.’            ‘m’   ‘/’   ✔︎   ✔︎
 
@@ -1013,8 +1013,8 @@ enable, disable, and activate Loco, as well as the set of keys and
 behaviours for entering key sequences.
 
 See the commands ‘loco-set-standard-configuration’ and
-‘loco-unset-default-configuration’ in the source code to understand how
-key sequences are bound and unbound, respectively, to enable, disble,
+‘loco-unset-standard-configuration’ in the source code to understand how
+key sequences are bound and unbound, respectively, to enable, disable,
 and activate Loco for each standard configuration (including the default
 configuration).
 
@@ -1091,9 +1091,9 @@ Node: Customization41439
 Node: Using the "Easy Customization Interface"41835
 Node: Mapping Caps Lock to Control42841
 Node: Going further44393
-Node: Author and copyright45323
-Node: License45574
-Node: Colophon45850
+Node: Author and copyright45325
+Node: License45576
+Node: Colophon45852
 
 End Tag Table
 

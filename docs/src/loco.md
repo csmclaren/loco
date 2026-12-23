@@ -461,7 +461,7 @@ These allow one to use Loco beyond what is provided by the default configuration
 | `super-return-cp`   | <kbd>s&#8209;&lt;return&gt;</kbd>                                                                      |       <kbd>,</kbd>       |     <kbd>.</kbd>      | <kbd>m</kbd> |    <kbd>/</kbd>     |                  |                  |
 | `control-jk`        | <kbd>C&#8209;j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C&#8209;k</kbd> and apply <kbd>Meta</kbd> |       <kbd>j</kbd>       |     <kbd>k</kbd>      | <kbd>l</kbd> |    <kbd>;</kbd>     | &#x2714;&#xFE0E; |                  |
 | `super-jk`          | <kbd>s&#8209;j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s&#8209;k</kbd> and apply <kbd>Meta</kbd> |       <kbd>j</kbd>       |     <kbd>k</kbd>      | <kbd>l</kbd> |    <kbd>;</kbd>     | &#x2714;&#xFE0E; |                  |
-| `control-cp`        | <kbd>C&#8209;,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C&#8209;,</kbd> and apply <kbd>Meta</kbd> |       <kbd>,</kbd>       |     <kbd>.</kbd>      | <kbd>m</kbd> |    <kbd>/</kbd>     | &#x2714;&#xFE0E; |                  |
+| `control-cp`        | <kbd>C&#8209;,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C&#8209;.</kbd> and apply <kbd>Meta</kbd> |       <kbd>,</kbd>       |     <kbd>.</kbd>      | <kbd>m</kbd> |    <kbd>/</kbd>     | &#x2714;&#xFE0E; |                  |
 | `super-cp`          | <kbd>s&#8209;,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s&#8209;.</kbd> and apply <kbd>Meta</kbd> |       <kbd>,</kbd>       |     <kbd>.</kbd>      | <kbd>m</kbd> |    <kbd>/</kbd>     | &#x2714;&#xFE0E; |                  |
 | `double-tap-cp`     | <kbd>,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>.</kbd> and apply <kbd>Meta</kbd>                 |       <kbd>,</kbd>       |     <kbd>.</kbd>      | <kbd>m</kbd> |    <kbd>/</kbd>     | &#x2714;&#xFE0E; | &#x2714;&#xFE0E; |
 
@@ -534,7 +534,7 @@ For example, on MacOS, where keys are not easily remapped system-wide, mapping <
 
 With only a few lines of code, you can specify the key sequences to enable, disable, and activate Loco, as well as the set of keys and behaviours for entering key sequences.
 
-See the commands `loco-set-standard-configuration` and `loco-unset-default-configuration` in the source code to understand how key sequences are bound and unbound, respectively, to enable, disble, and activate Loco for each standard configuration (including the default configuration).
+See the commands `loco-set-standard-configuration` and `loco-unset-standard-configuration` in the source code to understand how key sequences are bound and unbound, respectively, to enable, disable, and activate Loco for each standard configuration (including the default configuration).
 
 See the command `loco-read-kseq` in the source code to understand how the set of keys and behaviours are specified for entering key sequences. Note that all standard configurations ultimately call this one command. It accepts many keyword arguments, all of which are explained in the documentation for that command.
 

@@ -787,7 +787,7 @@ Name
  @tab 
 @item 
 @code{control-cp}
- @tab @kbd{C‑,} and apply @kbd{Control}, @kbd{C‑,} and apply @kbd{Meta}
+ @tab @kbd{C‑,} and apply @kbd{Control}, @kbd{C‑.} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}
@@ -910,7 +910,7 @@ Press @emph{Done} when complete.
 @subsection Going further
 With only a few lines of code, you can specify the key sequences to enable, disable, and activate Loco, as well as the set of keys and behaviours for entering key sequences.
 
-See the commands @code{loco-set-standard-configuration} and @code{loco-unset-default-configuration} in the source code to understand how key sequences are bound and unbound, respectively, to enable, disble, and activate Loco for each standard configuration (including the default configuration).
+See the commands @code{loco-set-standard-configuration} and @code{loco-unset-standard-configuration} in the source code to understand how key sequences are bound and unbound, respectively, to enable, disable, and activate Loco for each standard configuration (including the default configuration).
 
 See the command @code{loco-read-kseq} in the source code to understand how the set of keys and behaviours are specified for entering key sequences. Note that all standard configurations ultimately call this one command. It accepts many keyword arguments, all of which are explained in the documentation for that command.
 

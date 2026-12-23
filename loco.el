@@ -29,7 +29,7 @@
 ;;; Commentary:
 
 ;; Loco is a library and minor mode to help you enter complex key sequences
-;; with ease. For full details, see the documentation distributed with this
+;; with ease.  For full details, see the documentation distributed with this
 ;; file.
 
 ;;; Code:
@@ -358,7 +358,7 @@ KSEQ              If non-nil, key events will be taken from this vector
 STRIP             If non-nil, this function should strip all modifiers
                   (except Shift) from keys.  This can improve flow and help
                   prevent key entry errors due to a modifier key being
-                  accidentially held down longer than necessary.  If nil,
+                  accidentally held down longer than necessary.  If nil,
                   modifiers are maintained.  In this case, Loco will (properly)
                   merge any modifiers on a key with the set of pending
                   modifiers.
@@ -1014,7 +1014,7 @@ double-tap-cp"
   (keymap-global-set "C-c ." #'global-loco-mode))
 
 (defun loco--default-keymap-global-unset ()
-  "Set default key sequences for `loco-mode' and `global-loco-mode'."
+  "Unset default key sequences for `loco-mode' and `global-loco-mode'."
   (keymap-global-unset "C-c ,")
   (keymap-global-unset "C-c ."))
 
@@ -1422,7 +1422,7 @@ FMT-STR is a format string, followed by ARGS as in \"format\"."
 ;; Low-level (no use of global variables declared herein)
 
 (defun loco--plist-get-d (plist prop default)
-  "Get the value of PROP in PLIST, or set it to DEFAULT if not present."
+  "Get the value of PROP in PLIST, or DEFAULT if not present."
   (if (plist-member plist prop)
       (plist-get plist prop)
     default))
@@ -1463,7 +1463,7 @@ KEY-S-OP      If non-nil, this key will open the Assist Menu."
 Given a KEY, this function returns a string representation of the KEY suitable
 for display in the Assist Menu.
 
-KEY A key single key."
+KEY  A single key."
   (propertize (loco--format-key key) 'face 'help-key-binding))
 
 (defun loco--format-am-section (section)
@@ -1547,7 +1547,7 @@ Duplicates are returned in the order they were first found in SEQ."
 (defun loco--seq-first (seq)
   "Return the first element of SEQ.
 
-If SEQ is a sequence with one or more element, return the first element,
+If SEQ is a sequence with one or more elements, return the first element,
 otherwise return nil."
   (when (and seq (sequencep seq) (> (seq-length seq) 0))
     (seq-elt seq 0)))
@@ -1563,7 +1563,7 @@ otherwise return nil."
 (defun loco--seq-not-first (seq)
   "Return all but the first element of SEQ.
 
-If SEQ is a sequence with one or more element, return all but the first
+If SEQ is a sequence with one or more elements, return all but the first
 element, otherwise return nil."
   (when (and seq (sequencep seq) (> (seq-length seq) 0))
     (seq-subseq seq 1)))
