@@ -529,6 +529,7 @@ VALIDATE          If non-nil, validate all keys used by this function
                 (cond
                   ;; quit
                   ((eq e-o key-am-quit)
+                    (setq should-loop nil)
                     (loco--invoke-kseq-str "C-g"))
                   ;; close the assist menu
                   ((eq e-o key-am-s-cl)
@@ -680,11 +681,9 @@ VALIDATE          If non-nil, validate all keys used by this function
                 (if d
                     (describe-key kseq-t)
                   (progn
-                    (setq last-command-event e-p
-                          real-this-command binding
-                          this-command binding)
+                    (setq last-command-event kseq-last)
                     (unwind-protect
-                      (call-interactively binding)
+                      (loco--execute-command binding)
                       (loco--log 3 "[%s.unwind]" fn-name)))))
               ((or (keymapp binding) (eq binding t))
                 (loco--log 2 "incomplete binding (%s)"
@@ -1072,16 +1071,22 @@ ARGS  Additional arguments to be passed to `loco-read-kseq'."
 ;; Private functions
 ;; High-level (use of global variables declared herein)
 
+(defun loco--execute-command (command)
+  "Execute COMMAND in the same way as the command loop of Emacs.
+
+Unlike `call-interactively', this supports keyboard macros and respects
+disabled commands."
+  (setq prefix-arg current-prefix-arg
+        real-this-command command
+        this-command command)
+  (command-execute command))
+
 (defun loco--invoke-kseq-str (kseq-str)
   "Invoke the command bound to KSEQ-STR in the current context."
   (let* ((keymap (current-active-maps))
          (binding (keymap-lookup keymap kseq-str)))
-    (if binding
-        (if (commandp binding)
-            (let ((command binding))
-              (setq real-this-command command
-                    this-command command)
-              (call-interactively command))))))
+    (when (commandp binding)
+      (loco--execute-command binding))))
 
 ;; Keys: Formatting and parsing
 ;; Private functions
