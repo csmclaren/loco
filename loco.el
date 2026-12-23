@@ -1273,8 +1273,9 @@ S     If unspecified, do not change the Super (s-) modifier;
 SH    If unspecified, do not change the Shift (S-) modifier;
       If non-nil, add the Shift (S-) modifier to the event;
       If nil, remove the Shift (S-) modifier from the event."
-  (let* ((e-bt (event-basic-type e))
+  (let* (;; NOTE `event-basic-type' needs `event-modifiers' to be called first.
          (e-m (event-modifiers e))
+         (e-bt (event-basic-type e))
          (a (if (plist-member args :a)
                 (not (null (plist-get args :a)))
               (memq 'alt e-m)))
@@ -1300,6 +1301,10 @@ SH    If unspecified, do not change the Shift (S-) modifier;
               (hyper-bit (ash 1 24))
               (super-bit (ash 1 23))
               (alt-bit (ash 1 22)))
+          ;; NOTE Without Control, a shifted letter is its capital letter.
+          (when (and sh (not c) (/= e-bt (upcase e-bt)))
+            (setq e-bt (upcase e-bt)
+                  sh nil))
           (when a
             (setq e-bt (logior e-bt alt-bit)))
           (when c
@@ -1317,16 +1322,14 @@ SH    If unspecified, do not change the Shift (S-) modifier;
           (when s
             (setq e-bt (logior e-bt super-bit)))
           (when sh
-            (setq e-bt (if (<= ?a e-bt ?z)
-                           (- e-bt 32)
-                         (logior e-bt shift-bit))))
+            (setq e-bt (logior e-bt shift-bit)))
           e-bt)
       (let ((prefixes (list (cons a "A-")
                             (cons c "C-")
                             (cons h "H-")
                             (cons m "M-")
-                            (cons s "s-")
-                            (cons sh "S-")))
+                            (cons sh "S-")
+                            (cons s "s-")))
             (result ""))
         (dolist (prefix prefixes)
           (when (car prefix)
@@ -1350,8 +1353,8 @@ SH  If non-nil, include the Shift (S-) modifier in the string."
           (if c "C-" "")
           (if h "H-" "")
           (if m "M-" "")
-          (if s "s-" "")
-          (if sh "S-" "")))
+          (if sh "S-" "")
+          (if s "s-" "")))
 
 ;; Logging
 ;; Private functions
