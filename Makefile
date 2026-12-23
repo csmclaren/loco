@@ -57,6 +57,8 @@ docs: \
 	$(NAME).info
 
 docs/build/$(NAME).html: \
+	Makefile \
+	meta.mk \
 	$(wildcard $(FILTER_DIR)/*) \
 	$(wildcard $(TEMPLATE_DIR)/*) \
 	$(CSS) \
@@ -78,6 +80,8 @@ docs/build/$(NAME).html: \
 		docs/src/$(NAME).md
 
 docs/build/$(NAME).md: \
+	Makefile \
+	meta.mk \
 	$(wildcard $(FILTER_DIR)/*) \
 	docs/src/$(NAME).md | check-pandoc
 	@mkdir -p $(@D)
@@ -94,7 +98,10 @@ docs/build/$(NAME).md: \
 		docs/src/$(NAME).md
 
 docs/build/$(NAME).texi: \
+	Makefile \
+	meta.mk \
 	$(wildcard $(FILTER_DIR)/*) \
+	$(wildcard $(TEMPLATE_DIR)/*) \
 	docs/src/$(NAME).md | check-pandoc
 	@mkdir -p $(@D)
 	pandoc \
