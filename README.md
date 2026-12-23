@@ -22,12 +22,12 @@ Once activated, you can type any key sequence, taking advantage of the following
 - <kbd>k</kbd> to apply the modifier <kbd>Meta</kbd> to the next non‑special key; or
 - <kbd>l</kbd> to open a menu that includes options to:
   - apply other modifiers (for example, <kbd>Alt</kbd>, <kbd>Hyper</kbd>, or <kbd>Super</kbd>) to the next non‑special key; or
-  - enter the special keys themselves as the literal characters *j*, *k*, or *l*.
+  - enter the special keys themselves as the literal characters _j_, _k_, or _l_.
 
 ### Examples (using the default configuration)
 
 | Typed Key Sequence | Translated Key Sequence | Command       |
-|--------------------|-------------------------|---------------|
+| ------------------ | ----------------------- | ------------- |
 | <kbd>j d</kbd>     | <kbd>C-d</kbd>          | `delete-char` |
 | <kbd>k d</kbd>     | <kbd>M-d</kbd>          | `kill-word`   |
 | <kbd>j h i</kbd>   | <kbd>C-h i</kbd>        | `info`        |

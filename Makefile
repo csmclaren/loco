@@ -74,7 +74,7 @@ check-pandoc:
 
 .PHONY: clean
 clean:
-	$(RM) -f $(NAME).info README.md
+	$(RM) -f $(NAME).info
 	$(RM) -fr dist docs/build
 
 .PHONY: dist
@@ -134,8 +134,7 @@ docs: \
 	dist-docs \
 	docs/build/$(NAME).md \
 	docs/build/$(NAME).texi \
-	$(NAME).info \
-	README.md
+	$(NAME).info
 
 docs/build/$(NAME).md: \
 	$(wildcard $(FILTER_DIR)/*) \
@@ -172,18 +171,3 @@ docs/build/$(NAME).texi: \
 
 $(NAME).info: docs/build/$(NAME).texi | check-makeinfo
 	makeinfo --output $@ docs/build/$(NAME).texi
-
-README.md: \
-	$(wildcard $(FILTER_DIR)/*) \
-	docs/src/README.md | check-pandoc
-	pandoc \
-		--from gfm \
-		--lua-filter=$(FILTER_DIR)/replace.lua \
-		--lua-filter=$(FILTER_DIR)/toc.lua \
-		--metadata name=$(NAME) \
-		--metadata repository-url=$(REPOSITORY_URL) \
-		--metadata version=$(VERSION) \
-		--output $@ \
-		--to gfm \
-		--wrap none \
-		docs/src/README.md
