@@ -1111,7 +1111,7 @@ File: loco.info,  Node: License,  Next: Colophon,  Prev: Author and copyright,  
 
 Unless otherwise noted, all files in this project are licensed under the
 GNU (https://www.gnu.org) General Public License v3.0.  See the COPYING
-(/COPYING) file for details.
+(../../COPYING) file for details.
 
 
 File: loco.info,  Node: Colophon,  Prev: License,  Up: Top
@@ -1164,7 +1164,7 @@ Node: Mapping Caps Lock to Control45245
 Node: Going further46797
 Node: Author and copyright47727
 Node: License47978
-Node: Colophon48265
+Node: Colophon48270
 
 End Tag Table
 

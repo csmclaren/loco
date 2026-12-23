@@ -1,9 +1,6 @@
 ---
 dircategory: 'Emacs'
 direntry: '\* Loco: (loco).                 Enter complex key sequences with ease!'
-filter_process_github_links:
-  org: csmclaren
-  root: docs/build
 filter_toc_exclude_pattern: 'table%-of%-contents'
 title: 'Loco'
 ---
@@ -544,7 +541,7 @@ This project was written and copyrighted in 2024 by Chris McLaren ([@csmclaren](
 
 ## License
 
-Unless otherwise noted, all files in this project are licensed under the [GNU](https://www.gnu.org) General Public License v3.0. See the [COPYING](/COPYING) file for details.
+Unless otherwise noted, all files in this project are licensed under the [GNU](https://www.gnu.org) General Public License v3.0. See the [COPYING](../../COPYING) file for details.
 
 ## Colophon
 
