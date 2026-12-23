@@ -156,10 +156,10 @@ docs/build/$(NAME).texi: \
 	pandoc \
 		--from gfm \
 		--lua-filter=$(FILTER_DIR)/adjust-header-depths.lua \
+		--lua-filter=$(FILTER_DIR)/prepare-info.lua \
 		--lua-filter=$(FILTER_DIR)/process-kbd.lua \
 		--lua-filter=$(FILTER_DIR)/strip-headers.lua \
 		--lua-filter=$(FILTER_DIR)/trim-headers.lua \
-		--lua-filter=$(FILTER_DIR)/toc.lua \
 		--output $@ \
 		--template $(TEMPLATE_DIR)/default.texinfo \
 		--to texinfo \

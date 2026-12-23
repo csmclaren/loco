@@ -21,7 +21,6 @@
 Loco is a library and minor mode to help you enter complex key sequences with ease.
 
 @menu
-* Table of contents::
 * Introduction::
 * Installation::
 * Background::
@@ -30,146 +29,6 @@ Loco is a library and minor mode to help you enter complex key sequences with ea
 * License::
 * Colophon::
 @end menu
-
-@node Table of contents
-@chapter Table of contents
-@itemize
-@item
-@ref{Examples using the default configuration,,Examples (using the default configuration)}
-@itemize
-@end itemize
-
-@item
-@ref{From MELPA,,From MELPA}
-@itemize
-@end itemize
-
-@item
-@ref{From source,,From source}
-@itemize
-@end itemize
-
-@item
-@ref{Keys key sequences and commands,,Keys@comma{} key sequences@comma{} and commands}
-@itemize
-@end itemize
-
-@item
-@ref{How Loco is different,,How Loco is different}
-@itemize
-@end itemize
-
-@item
-@ref{Enabling and disabling Loco,,Enabling and disabling Loco}
-@itemize
-@end itemize
-
-@item
-@ref{The default configuration,,The default configuration}
-@itemize
-@item
-@ref{Activating Loco,,Activating Loco}
-@itemize
-@end itemize
-
-@item
-@ref{Entering key sequences,,Entering key sequences}
-@itemize
-@item
-@ref{Normal operation ie when the Assist Menu is closed,,Normal operation (i.e.@comma{} when the Assist Menu is closed)}
-@itemize
-@end itemize
-
-@item
-@ref{Assisted operation ie when the Assist Menu is open,,Assisted operation (i.e.@comma{} when the Assist Menu is open)}
-@itemize
-@end itemize
-
-@item
-@ref{Rock and roll,,Rock and roll}
-@itemize
-@end itemize
-
-@item
-@ref{Persistent keys,,Persistent keys}
-@itemize
-@end itemize
-
-@item
-@ref{Typical key sequences and their translations,,Typical key sequences and their translations}
-@itemize
-@end itemize
-
-@item
-@ref{More difficult key sequences and their translations,,More difficult key sequences and their translations}
-@itemize
-@end itemize
-
-@end itemize
-
-@end itemize
-
-@item
-@ref{Describing commands,,Describing commands}
-@itemize
-@end itemize
-
-@item
-@ref{Working with which-key,,Working with which-key}
-@itemize
-@end itemize
-
-@item
-@ref{Standard configurations,,Standard configurations}
-@itemize
-@item
-@ref{Details}
-@itemize
-@end itemize
-
-@item
-@ref{Summary}
-@itemize
-@end itemize
-
-@end itemize
-
-@item
-@ref{Repeating commands,,Repeating commands}
-@itemize
-@end itemize
-
-@item
-@ref{Working with physical modifier keys,,Working with physical modifier keys}
-@itemize
-@end itemize
-
-@item
-@ref{Considerations when using a terminal,,Considerations when using a terminal}
-@itemize
-@end itemize
-
-@item
-@ref{Customization}
-@itemize
-@item
-@ref{Using the "Easy Customization Interface",,Using the "Easy Customization Interface"}
-@itemize
-@end itemize
-
-@item
-@ref{Mapping Caps Lock to Control,,Mapping Caps Lock to Control}
-@itemize
-@end itemize
-
-@item
-@ref{Going further,,Going further}
-@itemize
-@end itemize
-
-@end itemize
-
-@end itemize
 
 @node Introduction
 @chapter Introduction
@@ -1061,7 +920,7 @@ This project was written and copyrighted in 2024 by Chris McLaren (@uref{https:/
 
 @node License
 @chapter License
-Unless otherwise noted, all files in this project are licensed under the @uref{https://www.gnu.org,GNU} General Public License v3.0. See the @uref{../../COPYING,COPYING} file for details.
+Unless otherwise noted, all files in this project are licensed under the @uref{https://www.gnu.org,GNU} General Public License v3.0. See the COPYING file for details.
 
 @node Colophon
 @chapter Colophon
