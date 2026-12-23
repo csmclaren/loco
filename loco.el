@@ -653,6 +653,9 @@ VALIDATE          If non-nil, validate all keys used by this function
                               (current-active-maps)
                             (remove loco-mode-keymap (current-active-maps))))
                  (result (loco--lookup-kseq kseq-p keymaps))
+                 (shift-result (unless (seq-elt result 1)
+                                 (loco--lookup-kseq-unshifted kseq-p keymaps)))
+                 (result (or shift-result result))
                  (kseq-t3 (seq-elt result 0))
                  (kseq-t3-str (loco--format-kseq kseq-t3))
                  (binding (seq-elt result 1))
@@ -662,6 +665,8 @@ VALIDATE          If non-nil, validate all keys used by this function
                  (kseq-not-last-str (loco--format-kseq kseq-not-last)))
 
             (setq kseq-t kseq-t3)
+            (when shift-result
+              (setq kseq-p (seq-elt shift-result 2)))
 
             ;; after lookup kseq
 
@@ -681,7 +686,9 @@ VALIDATE          If non-nil, validate all keys used by this function
                 (if d
                     (describe-key kseq-t)
                   (progn
-                    (setq last-command-event kseq-last)
+                    (setq last-command-event kseq-last
+                          this-command-keys-shift-translated
+                          (not (null shift-result)))
                     ;; NOTE Emacs handles a repeated C-u with a temporary
                     ;; keymap.  It removes that keymap when Loco is activated,
                     ;; so Loco must handle a repeated C-u itself.
@@ -1186,6 +1193,21 @@ translation), or nil."
     ;; return kseq-t3 and binding
 
     (list kseq-t3 binding)))
+
+(defun loco--lookup-kseq-unshifted (kseq keymap)
+  "Lookup a KSEQ in a KEYMAP, without Shift on its last key.
+
+Like Emacs, Loco does this if a key sequence with Shift is undefined.
+
+Returns the same as `loco--lookup-kseq', followed by KSEQ without Shift, or nil
+if the last key does not include Shift or there is no binding."
+  (let ((key (loco--seq-last kseq)))
+    (when (memq 'shift (event-modifiers key))
+      (let* ((key (loco--remove-modifiers key nil nil nil nil nil t))
+             (kseq (vconcat (loco--seq-not-last kseq) (vector key)))
+             (result (loco--lookup-kseq kseq keymap)))
+        (when (seq-elt result 1)
+          (append result (list kseq)))))))
 
 (defun loco--translate-kseq (kseq translation-keymap)
   "Translate a KSEQ using a TRANSLATION-KEYMAP."
