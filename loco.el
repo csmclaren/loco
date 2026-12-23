@@ -949,15 +949,15 @@ ARGS  Additional arguments to be passed to `loco-read-kseq'."
 Valid options for CONFIG:
 
 shift-return-jk
-control‑return‑jk
-super‑return‑jk
+control-return-jk
+super-return-jk
 shift-return-cp
-control‑return‑cp
-super‑return‑cp
-control‑jk
-super‑jk
-control‑cp
-super‑cp
+control-return-cp
+super-return-cp
+control-jk
+super-jk
+control-cp
+super-cp
 double-tap-cp"
   (cond
     ((or (eq config 'shift-return-jk) (eq config 'shift-return-cp))

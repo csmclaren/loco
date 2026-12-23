@@ -541,7 +541,7 @@ These allow one to use Loco beyond what is provided by the default configuration
 @itemize
 @item
 @example
-shift‑return‑jk
+shift-return-jk
 @end example
 
 This is the default configuration, described @ref{The default configuration,,above}.
@@ -555,7 +555,7 @@ Note that this:
 is equivalent to:
 
 @verbatim
-(loco-set-standard-configuration 'shift‑return‑jk)
+(loco-set-standard-configuration 'shift-return-jk)
 @end verbatim
 
 Similarly, this:
@@ -567,20 +567,20 @@ Similarly, this:
 is equivalent to:
 
 @verbatim
-(loco-unset-standard-configuration 'shift‑return‑jk)
+(loco-unset-standard-configuration 'shift-return-jk)
 @end verbatim
 
 @item
-@code{control‑return‑jk} and @code{super‑return‑jk}
+@code{control-return-jk} and @code{super-return-jk}
 
-These are similar to @code{shift‑return‑jk}, but use different modifier keys for activation.
+These are similar to @code{shift-return-jk}, but use different modifier keys for activation.
 
 Instead of using @kbd{S-<return>} to activate Loco, they use @kbd{C-<return>} and @kbd{s-<return>}, respectively. And instead of using @kbd{C-h S-<return>} for purposes of describing a key sequence, they use @kbd{C-h C-<return>} and @kbd{C-h s-<return>}, respectively.
 
-These configurations may be preferable if @kbd{Control} or @kbd{Super} are better located on your keyboard or if you have already bound @kbd{S-<return>} to another command. Other than the change of activation key, all other functionality remains the same as per @code{shift‑return‑jk}.
+These configurations may be preferable if @kbd{Control} or @kbd{Super} are better located on your keyboard or if you have already bound @kbd{S-<return>} to another command. Other than the change of activation key, all other functionality remains the same as per @code{shift-return-jk}.
 
 @item
-@code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}
+@code{shift-return-cp}, @code{control-return-cp}, and @code{super-return-cp}
 
 These are similar to the above three configurations in terms of activation, but use different keys to enter key sequences.
 
@@ -597,7 +597,7 @@ Note that, by default, the Assist Menu also reserves @kbd{A} @kbd{C} @kbd{H} @kb
 @end quotation
 @item
 @example
-control‑jk
+control-jk
 @end example
 
 Activation keys can also function as modifiers, allowing you to both activate Loco and set a pending modifier with a single key.
@@ -606,48 +606,48 @@ In this configuration, @kbd{C-j} and @kbd{C-k} both activate Loco to read a key 
 
 For purposes of describing a key sequence, @kbd{C-h C-j} activates Loco with @kbd{Control} pending and @kbd{C-h C-k} with @kbd{Meta} pending.
 
-Entering key sequences is similar to @code{shift‑return‑jk}, @code{control‑return‑jk}, and @code{super‑return‑jk}, but this configuration will also strip all modifiers from any key that it reads.
+Entering key sequences is similar to @code{shift-return-jk}, @code{control-return-jk}, and @code{super-return-jk}, but this configuration will also strip all modifiers from any key that it reads.
 
 As per @ref{Working with physical modifier keys,,Working with physical modifier keys}, Loco is happy to merge any modified keys with any pending modifiers. When activating Loco with a key that is similar to the keys required to toggle pending modifiers, accidentally holding any physical modifier key past its intended key may modify subsequent keys, resulting in a key sequence bound to a different command that intended. Stripping modifiers from keys allows for some forgiveness when typing quickly, to ensure the modifiers aren't incorrectly applied to the wrong keys.
 
 @item
 @example
-super‑jk
+super-jk
 @end example
 
-This configuration is similar to @code{control‑jk}, but uses different modifier keys for activation.
+This configuration is similar to @code{control-jk}, but uses different modifier keys for activation.
 
 In this configuration, @kbd{s-j} and @kbd{s-k} both activate Loco to read a key sequence and execute the command to which it is bound, but @kbd{s-j} activates Loco with @kbd{Control} pending and @kbd{s-k} with @kbd{Meta} pending.
 
 For purposes of describing a key sequence, @kbd{C-h s-j} activates Loco with @kbd{Control} pending and @kbd{C-h s-k} with @kbd{Meta} pending.
 
-Entering key sequences is similar to @code{shift‑return‑jk}, @code{control‑return‑jk}, and @code{super‑return‑jk}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk}.
+Entering key sequences is similar to @code{shift-return-jk}, @code{control-return-jk}, and @code{super-return-jk}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control-jk}.
 
 @item
 @example
-control‑cp
+control-cp
 @end example
 
 In this configuration, @kbd{C-,} and @kbd{C-.} both activate Loco to read a key sequence and execute the command to which it is bound, but @kbd{C-,} activates Loco with @kbd{Control} pending and @kbd{C-.} with @kbd{Meta} pending.
 
 For purposes of describing a key sequence, @kbd{C-h C-,} activates Loco with @kbd{Control} pending and @kbd{C-h C-.} with @kbd{Meta} pending.
 
-Entering key sequences is similar to @code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk} and @code{super-jk}.
+Entering key sequences is similar to @code{shift-return-cp}, @code{control-return-cp}, and @code{super-return-cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control-jk} and @code{super-jk}.
 
 @item
 @example
-super‑cp
+super-cp
 @end example
 
 In this configuration, @kbd{s-,} and @kbd{s-.} both activate Loco to read a key sequence and execute the command to which it is bound, but @kbd{s-,} activates Loco with @kbd{Control} pending and @kbd{s-.} with @kbd{Meta} pending.
 
 For purposes of describing a key sequence, @kbd{C-h s-,} activates Loco with @kbd{Control} pending and @kbd{C-h s-.} with @kbd{Meta} pending.
 
-Entering key sequences is similar to @code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk}, @code{super-jk}, and @code{control-cp}.
+Entering key sequences is similar to @code{shift-return-cp}, @code{control-return-cp}, and @code{super-return-cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control-jk}, @code{super-jk}, and @code{control-cp}.
 
 @item
 @example
-double-tap‑cp
+double-tap-cp
 @end example
 
 Activation keys can avoid modifiers completely, allowing you use Loco without using any physical modifier keys.
@@ -656,7 +656,7 @@ In this configuration, @kbd{,} and @kbd{.} both activate Loco to read a key sequ
 
 For purposes of describing a key sequence, @kbd{C-h ,} activates Loco with @kbd{Control} pending and @kbd{C-h .} with @kbd{Meta} pending.
 
-Entering key sequences is similar to @code{shift‑return‑cp}, @code{control‑return‑cp}, and @code{super‑return‑cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control‑jk}, @code{super-jk}, @code{control-cp}, and @code{super-cp}. It will also apply the @emph{double-tap} rule.
+Entering key sequences is similar to @code{shift-return-cp}, @code{control-return-cp}, and @code{super-return-cp}, but this configuration will also strip all modifiers from any key that it reads, similar to @code{control-jk}, @code{super-jk}, @code{control-cp}, and @code{super-cp}. It will also apply the @emph{double-tap} rule.
 
 The effect of setting unmodified @kbd{,} and @kbd{.} as activation keys is significant. By rebinding them to activation keys, they no longer perform their original purpose: to enter a literal comma or period, respectively. Both are essential punctuation, second only to the letters and digits in terms of frequency of use.
 
@@ -703,7 +703,7 @@ Fortunately, we can use the Assist Menu for this. @kbd{C-,} and @kbd{M-.} can be
 
 @node Summary
 @subsection Summary
-@multitable {@code{control‑return‑cp}} {@kbd{s‑,} and apply @kbd{Control}, @kbd{s‑.} and apply @kbd{Meta}} {Apply @kbd{Control}} {Apply @kbd{Meta}} {@kbd{m}} {@kbd{/}} {✔︎} {✔︎} 
+@multitable {@code{control-return-cp}} {@kbd{s‑,} and apply @kbd{Control}, @kbd{s‑.} and apply @kbd{Meta}} {Apply @kbd{Control}} {Apply @kbd{Meta}} {@kbd{m}} {@kbd{/}} {✔︎} {✔︎} 
 @headitem 
 Name
  @tab Activate
@@ -714,7 +714,7 @@ Name
  @tab S
  @tab DT
 @item 
-@code{shift‑return‑jk}
+@code{shift-return-jk}
  @tab @kbd{S‑<return>}
  @tab @kbd{j}
  @tab @kbd{k}
@@ -723,7 +723,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{control‑return‑jk}
+@code{control-return-jk}
  @tab @kbd{C‑<return>}
  @tab @kbd{j}
  @tab @kbd{k}
@@ -732,7 +732,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{super‑return‑jk}
+@code{super-return-jk}
  @tab @kbd{s‑<return>}
  @tab @kbd{j}
  @tab @kbd{k}
@@ -741,7 +741,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{shift‑return‑cp}
+@code{shift-return-cp}
  @tab @kbd{S‑<return>}
  @tab @kbd{,}
  @tab @kbd{.}
@@ -750,7 +750,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{control‑return‑cp}
+@code{control-return-cp}
  @tab @kbd{C‑<return>}
  @tab @kbd{,}
  @tab @kbd{.}
@@ -759,7 +759,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{super‑return‑cp}
+@code{super-return-cp}
  @tab @kbd{s‑<return>}
  @tab @kbd{,}
  @tab @kbd{.}
@@ -768,7 +768,7 @@ Name
  @tab 
  @tab 
 @item 
-@code{control‑jk}
+@code{control-jk}
  @tab @kbd{C‑j} and apply @kbd{Control}, @kbd{C‑k} and apply @kbd{Meta}
  @tab @kbd{j}
  @tab @kbd{k}
@@ -777,7 +777,7 @@ Name
  @tab ✔︎
  @tab 
 @item 
-@code{super‑jk}
+@code{super-jk}
  @tab @kbd{s‑j} and apply @kbd{Control}, @kbd{s‑k} and apply @kbd{Meta}
  @tab @kbd{j}
  @tab @kbd{k}
@@ -786,7 +786,7 @@ Name
  @tab ✔︎
  @tab 
 @item 
-@code{control‑cp}
+@code{control-cp}
  @tab @kbd{C‑,} and apply @kbd{Control}, @kbd{C‑,} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}
@@ -795,7 +795,7 @@ Name
  @tab ✔︎
  @tab 
 @item 
-@code{super‑cp}
+@code{super-cp}
  @tab @kbd{s‑,} and apply @kbd{Control}, @kbd{s‑.} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}
@@ -804,7 +804,7 @@ Name
  @tab ✔︎
  @tab 
 @item 
-@code{double‑tap‑cp}
+@code{double-tap-cp}
  @tab @kbd{,} and apply @kbd{Control}, @kbd{.} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}

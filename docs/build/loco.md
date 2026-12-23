@@ -344,7 +344,7 @@ These allow one to use Loco beyond what is provided by the default configuration
 
 #### Details
 
-- `shift‑return‑jk`
+- `shift-return-jk`
 
   This is the default configuration, described [above](#the-default-configuration).
 
@@ -357,7 +357,7 @@ These allow one to use Loco beyond what is provided by the default configuration
   is equivalent to:
 
   ``` lisp
-  (loco-set-standard-configuration 'shift‑return‑jk)
+  (loco-set-standard-configuration 'shift-return-jk)
   ```
 
   Similarly, this:
@@ -369,18 +369,18 @@ These allow one to use Loco beyond what is provided by the default configuration
   is equivalent to:
 
   ``` lisp
-  (loco-unset-standard-configuration 'shift‑return‑jk)
+  (loco-unset-standard-configuration 'shift-return-jk)
   ```
 
-- `control‑return‑jk` and `super‑return‑jk`
+- `control-return-jk` and `super-return-jk`
 
-  These are similar to `shift‑return‑jk`, but use different modifier keys for activation.
+  These are similar to `shift-return-jk`, but use different modifier keys for activation.
 
   Instead of using <kbd>S-\<return\></kbd> to activate Loco, they use <kbd>C-\<return\></kbd> and <kbd>s-\<return\></kbd>, respectively. And instead of using <kbd>C-h S-\<return\></kbd> for purposes of describing a key sequence, they use <kbd>C-h C-\<return\></kbd> and <kbd>C-h s-\<return\></kbd>, respectively.
 
-  These configurations may be preferable if <kbd>Control</kbd> or <kbd>Super</kbd> are better located on your keyboard or if you have already bound <kbd>S-\<return\></kbd> to another command. Other than the change of activation key, all other functionality remains the same as per `shift‑return‑jk`.
+  These configurations may be preferable if <kbd>Control</kbd> or <kbd>Super</kbd> are better located on your keyboard or if you have already bound <kbd>S-\<return\></kbd> to another command. Other than the change of activation key, all other functionality remains the same as per `shift-return-jk`.
 
-- `shift‑return‑cp`, `control‑return‑cp`, and `super‑return‑cp`
+- `shift-return-cp`, `control-return-cp`, and `super-return-cp`
 
   These are similar to the above three configurations in terms of activation, but use different keys to enter key sequences.
 
@@ -394,7 +394,7 @@ These allow one to use Loco beyond what is provided by the default configuration
 
   > Note that, by default, the Assist Menu also reserves <kbd>A</kbd> <kbd>C</kbd> <kbd>H</kbd> <kbd>M</kbd> and <kbd>S</kbd> as the [persistent](#persistent-keys) versions of <kbd>a</kbd> <kbd>c</kbd> <kbd>h</kbd> <kbd>m</kbd> and <kbd>s</kbd>, respectively. None of the persistent versions of these keys are removed from these configurations, so there does remain a means to toggle <kbd>Control</kbd> and <kbd>Meta</kbd> from the Assist Menu if desired.
 
-- `control‑jk`
+- `control-jk`
 
   Activation keys can also function as modifiers, allowing you to both activate Loco and set a pending modifier with a single key.
 
@@ -402,37 +402,37 @@ These allow one to use Loco beyond what is provided by the default configuration
 
   For purposes of describing a key sequence, <kbd>C-h C-j</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-h C-k</kbd> with <kbd>Meta</kbd> pending.
 
-  Entering key sequences is similar to `shift‑return‑jk`, `control‑return‑jk`, and `super‑return‑jk`, but this configuration will also strip all modifiers from any key that it reads.
+  Entering key sequences is similar to `shift-return-jk`, `control-return-jk`, and `super-return-jk`, but this configuration will also strip all modifiers from any key that it reads.
 
   As per [Working with physical modifier keys](#working-with-physical-modifier-keys), Loco is happy to merge any modified keys with any pending modifiers. When activating Loco with a key that is similar to the keys required to toggle pending modifiers, accidentally holding any physical modifier key past its intended key may modify subsequent keys, resulting in a key sequence bound to a different command that intended. Stripping modifiers from keys allows for some forgiveness when typing quickly, to ensure the modifiers aren't incorrectly applied to the wrong keys.
 
-- `super‑jk`
+- `super-jk`
 
-  This configuration is similar to `control‑jk`, but uses different modifier keys for activation.
+  This configuration is similar to `control-jk`, but uses different modifier keys for activation.
 
   In this configuration, <kbd>s-j</kbd> and <kbd>s-k</kbd> both activate Loco to read a key sequence and execute the command to which it is bound, but <kbd>s-j</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>s-k</kbd> with <kbd>Meta</kbd> pending.
 
   For purposes of describing a key sequence, <kbd>C-h s-j</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-h s-k</kbd> with <kbd>Meta</kbd> pending.
 
-  Entering key sequences is similar to `shift‑return‑jk`, `control‑return‑jk`, and `super‑return‑jk`, but this configuration will also strip all modifiers from any key that it reads, similar to `control‑jk`.
+  Entering key sequences is similar to `shift-return-jk`, `control-return-jk`, and `super-return-jk`, but this configuration will also strip all modifiers from any key that it reads, similar to `control-jk`.
 
-- `control‑cp`
+- `control-cp`
 
   In this configuration, <kbd>C-,</kbd> and <kbd>C-.</kbd> both activate Loco to read a key sequence and execute the command to which it is bound, but <kbd>C-,</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-.</kbd> with <kbd>Meta</kbd> pending.
 
   For purposes of describing a key sequence, <kbd>C-h C-,</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-h C-.</kbd> with <kbd>Meta</kbd> pending.
 
-  Entering key sequences is similar to `shift‑return‑cp`, `control‑return‑cp`, and `super‑return‑cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control‑jk` and `super-jk`.
+  Entering key sequences is similar to `shift-return-cp`, `control-return-cp`, and `super-return-cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control-jk` and `super-jk`.
 
-- `super‑cp`
+- `super-cp`
 
   In this configuration, <kbd>s-,</kbd> and <kbd>s-.</kbd> both activate Loco to read a key sequence and execute the command to which it is bound, but <kbd>s-,</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>s-.</kbd> with <kbd>Meta</kbd> pending.
 
   For purposes of describing a key sequence, <kbd>C-h s-,</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-h s-.</kbd> with <kbd>Meta</kbd> pending.
 
-  Entering key sequences is similar to `shift‑return‑cp`, `control‑return‑cp`, and `super‑return‑cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control‑jk`, `super-jk`, and `control-cp`.
+  Entering key sequences is similar to `shift-return-cp`, `control-return-cp`, and `super-return-cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control-jk`, `super-jk`, and `control-cp`.
 
-- `double-tap‑cp`
+- `double-tap-cp`
 
   Activation keys can avoid modifiers completely, allowing you use Loco without using any physical modifier keys.
 
@@ -440,7 +440,7 @@ These allow one to use Loco beyond what is provided by the default configuration
 
   For purposes of describing a key sequence, <kbd>C-h ,</kbd> activates Loco with <kbd>Control</kbd> pending and <kbd>C-h .</kbd> with <kbd>Meta</kbd> pending.
 
-  Entering key sequences is similar to `shift‑return‑cp`, `control‑return‑cp`, and `super‑return‑cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control‑jk`, `super-jk`, `control-cp`, and `super-cp`. It will also apply the *double-tap* rule.
+  Entering key sequences is similar to `shift-return-cp`, `control-return-cp`, and `super-return-cp`, but this configuration will also strip all modifiers from any key that it reads, similar to `control-jk`, `super-jk`, `control-cp`, and `super-cp`. It will also apply the *double-tap* rule.
 
   The effect of setting unmodified <kbd>,</kbd> and <kbd>.</kbd> as activation keys is significant. By rebinding them to activation keys, they no longer perform their original purpose: to enter a literal comma or period, respectively. Both are essential punctuation, second only to the letters and digits in terms of frequency of use.
 
@@ -480,17 +480,17 @@ These allow one to use Loco beyond what is provided by the default configuration
 
 | Name | Activate | Apply <kbd>Control</kbd> | Apply <kbd>Meta</kbd> | O | E & C | S | DT |
 |----|----|:--:|:--:|:--:|:--:|:--:|:--:|
-| `shift‑return‑jk` | <kbd>S‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `control‑return‑jk` | <kbd>C‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `super‑return‑jk` | <kbd>s‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `shift‑return‑cp` | <kbd>S‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `control‑return‑cp` | <kbd>C‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `super‑return‑cp` | <kbd>s‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `control‑jk` | <kbd>C‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
-| `super‑jk` | <kbd>s‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
-| `control‑cp` | <kbd>C‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑,</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
-| `super‑cp` | <kbd>s‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
-| `double‑tap‑cp` | <kbd>,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ | ✔︎ |
+| `shift-return-jk` | <kbd>S‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `control-return-jk` | <kbd>C‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `super-return-jk` | <kbd>s‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `shift-return-cp` | <kbd>S‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `control-return-cp` | <kbd>C‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `super-return-cp` | <kbd>s‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `control-jk` | <kbd>C‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
+| `super-jk` | <kbd>s‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
+| `control-cp` | <kbd>C‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑,</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
+| `super-cp` | <kbd>s‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
+| `double-tap-cp` | <kbd>,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ | ✔︎ |
 
 - O: Open the Assist Menu
 - E & C: Expand & Collapse the Assist Menu

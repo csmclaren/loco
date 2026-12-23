@@ -593,7 +593,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
 4.5.1 Details
 -------------
 
-   •      shift‑return‑jk
+   •      shift-return-jk
 
      This is the default configuration, described *note above: The
      default configuration.
@@ -604,7 +604,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
 
      is equivalent to:
 
-     (loco-set-standard-configuration 'shift‑return‑jk)
+     (loco-set-standard-configuration 'shift-return-jk)
 
      Similarly, this:
 
@@ -612,11 +612,11 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
 
      is equivalent to:
 
-     (loco-unset-standard-configuration 'shift‑return‑jk)
+     (loco-unset-standard-configuration 'shift-return-jk)
 
-   • ‘control‑return‑jk’ and ‘super‑return‑jk’
+   • ‘control-return-jk’ and ‘super-return-jk’
 
-     These are similar to ‘shift‑return‑jk’, but use different modifier
+     These are similar to ‘shift-return-jk’, but use different modifier
      keys for activation.
 
      Instead of using ‘S-<return>’ to activate Loco, they use
@@ -628,9 +628,9 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      better located on your keyboard or if you have already bound
      ‘S-<return>’ to another command.  Other than the change of
      activation key, all other functionality remains the same as per
-     ‘shift‑return‑jk’.
+     ‘shift-return-jk’.
 
-   • ‘shift‑return‑cp’, ‘control‑return‑cp’, and ‘super‑return‑cp’
+   • ‘shift-return-cp’, ‘control-return-cp’, and ‘super-return-cp’
 
      These are similar to the above three configurations in terms of
      activation, but use different keys to enter key sequences.
@@ -666,7 +666,7 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
           the persistent versions of these keys are removed from these
           configurations, so there does remain a means to toggle
           ‘Control’ and ‘Meta’ from the Assist Menu if desired.
-   •      control‑jk
+   •      control-jk
 
      Activation keys can also function as modifiers, allowing you to
      both activate Loco and set a pending modifier with a single key.
@@ -679,8 +679,8 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      For purposes of describing a key sequence, ‘C-h C-j’ activates Loco
      with ‘Control’ pending and ‘C-h C-k’ with ‘Meta’ pending.
 
-     Entering key sequences is similar to ‘shift‑return‑jk’,
-     ‘control‑return‑jk’, and ‘super‑return‑jk’, but this configuration
+     Entering key sequences is similar to ‘shift-return-jk’,
+     ‘control-return-jk’, and ‘super-return-jk’, but this configuration
      will also strip all modifiers from any key that it reads.
 
      As per *note Working with physical modifier keys: Working with
@@ -693,9 +693,9 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      keys allows for some forgiveness when typing quickly, to ensure the
      modifiers aren't incorrectly applied to the wrong keys.
 
-   •      super‑jk
+   •      super-jk
 
-     This configuration is similar to ‘control‑jk’, but uses different
+     This configuration is similar to ‘control-jk’, but uses different
      modifier keys for activation.
 
      In this configuration, ‘s-j’ and ‘s-k’ both activate Loco to read a
@@ -706,12 +706,12 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      For purposes of describing a key sequence, ‘C-h s-j’ activates Loco
      with ‘Control’ pending and ‘C-h s-k’ with ‘Meta’ pending.
 
-     Entering key sequences is similar to ‘shift‑return‑jk’,
-     ‘control‑return‑jk’, and ‘super‑return‑jk’, but this configuration
+     Entering key sequences is similar to ‘shift-return-jk’,
+     ‘control-return-jk’, and ‘super-return-jk’, but this configuration
      will also strip all modifiers from any key that it reads, similar
-     to ‘control‑jk’.
+     to ‘control-jk’.
 
-   •      control‑cp
+   •      control-cp
 
      In this configuration, ‘C-,’ and ‘C-.’ both activate Loco to read a
      key sequence and execute the command to which it is bound, but
@@ -721,12 +721,12 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      For purposes of describing a key sequence, ‘C-h C-,’ activates Loco
      with ‘Control’ pending and ‘C-h C-.’ with ‘Meta’ pending.
 
-     Entering key sequences is similar to ‘shift‑return‑cp’,
-     ‘control‑return‑cp’, and ‘super‑return‑cp’, but this configuration
+     Entering key sequences is similar to ‘shift-return-cp’,
+     ‘control-return-cp’, and ‘super-return-cp’, but this configuration
      will also strip all modifiers from any key that it reads, similar
-     to ‘control‑jk’ and ‘super-jk’.
+     to ‘control-jk’ and ‘super-jk’.
 
-   •      super‑cp
+   •      super-cp
 
      In this configuration, ‘s-,’ and ‘s-.’ both activate Loco to read a
      key sequence and execute the command to which it is bound, but
@@ -736,12 +736,12 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      For purposes of describing a key sequence, ‘C-h s-,’ activates Loco
      with ‘Control’ pending and ‘C-h s-.’ with ‘Meta’ pending.
 
-     Entering key sequences is similar to ‘shift‑return‑cp’,
-     ‘control‑return‑cp’, and ‘super‑return‑cp’, but this configuration
+     Entering key sequences is similar to ‘shift-return-cp’,
+     ‘control-return-cp’, and ‘super-return-cp’, but this configuration
      will also strip all modifiers from any key that it reads, similar
-     to ‘control‑jk’, ‘super-jk’, and ‘control-cp’.
+     to ‘control-jk’, ‘super-jk’, and ‘control-cp’.
 
-   •      double-tap‑cp
+   •      double-tap-cp
 
      Activation keys can avoid modifiers completely, allowing you use
      Loco without using any physical modifier keys.
@@ -753,10 +753,10 @@ File: loco.info,  Node: Details,  Next: Summary,  Up: Standard configurations
      For purposes of describing a key sequence, ‘C-h ,’ activates Loco
      with ‘Control’ pending and ‘C-h .’ with ‘Meta’ pending.
 
-     Entering key sequences is similar to ‘shift‑return‑cp’,
-     ‘control‑return‑cp’, and ‘super‑return‑cp’, but this configuration
+     Entering key sequences is similar to ‘shift-return-cp’,
+     ‘control-return-cp’, and ‘super-return-cp’, but this configuration
      will also strip all modifiers from any key that it reads, similar
-     to ‘control‑jk’, ‘super-jk’, ‘control-cp’, and ‘super-cp’.  It will
+     to ‘control-jk’, ‘super-jk’, ‘control-cp’, and ‘super-cp’.  It will
      also apply the _double-tap_ rule.
 
      The effect of setting unmodified ‘,’ and ‘.’ as activation keys is
@@ -826,17 +826,17 @@ File: loco.info,  Node: Summary,  Prev: Details,  Up: Standard configurations
 
 Name                  Activate                                            Apply ‘Control’   Apply ‘Meta’   O     E & C S   DT
 -------------------------------------------------------------------------------------------------------------------------------
-‘shift‑return‑jk’     ‘S‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘control‑return‑jk’   ‘C‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘super‑return‑jk’     ‘s‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘shift‑return‑cp’     ‘S‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘control‑return‑cp’   ‘C‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘super‑return‑cp’     ‘s‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘control‑jk’          ‘C‑j’ and apply ‘Control’, ‘C‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
-‘super‑jk’            ‘s‑j’ and apply ‘Control’, ‘s‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
-‘control‑cp’          ‘C‑,’ and apply ‘Control’, ‘C‑,’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
-‘super‑cp’            ‘s‑,’ and apply ‘Control’, ‘s‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
-‘double‑tap‑cp’       ‘,’ and apply ‘Control’, ‘.’ and apply ‘Meta’       ‘,’               ‘.’            ‘m’   ‘/’   ✔︎   ✔︎
+‘shift-return-jk’     ‘S‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘control-return-jk’   ‘C‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘super-return-jk’     ‘s‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘shift-return-cp’     ‘S‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘control-return-cp’   ‘C‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘super-return-cp’     ‘s‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘control-jk’          ‘C‑j’ and apply ‘Control’, ‘C‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
+‘super-jk’            ‘s‑j’ and apply ‘Control’, ‘s‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
+‘control-cp’          ‘C‑,’ and apply ‘Control’, ‘C‑,’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
+‘super-cp’            ‘s‑,’ and apply ‘Control’, ‘s‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
+‘double-tap-cp’       ‘,’ and apply ‘Control’, ‘.’ and apply ‘Meta’       ‘,’               ‘.’            ‘m’   ‘/’   ✔︎   ✔︎
 
    • O: Open the Assist Menu
    • E & C: Expand & Collapse the Assist Menu
@@ -1083,17 +1083,17 @@ Node: Describing commands22105
 Node: Working with which-key22929
 Node: Standard configurations23589
 Node: Details24473
-Node: Summary35274
-Node: Repeating commands37520
-Node: Working with physical modifier keys38182
-Node: Considerations when using a terminal38820
-Node: Customization41595
-Node: Using the "Easy Customization Interface"41991
-Node: Mapping Caps Lock to Control42997
-Node: Going further44549
-Node: Author and copyright45479
-Node: License45730
-Node: Colophon46006
+Node: Summary35154
+Node: Repeating commands37364
+Node: Working with physical modifier keys38026
+Node: Considerations when using a terminal38664
+Node: Customization41439
+Node: Using the "Easy Customization Interface"41835
+Node: Mapping Caps Lock to Control42841
+Node: Going further44393
+Node: Author and copyright45323
+Node: License45574
+Node: Colophon45850
 
 End Tag Table
 
