@@ -109,8 +109,6 @@ docs/build/$(NAME).texi: \
 		--lua-filter=$(FILTER_DIR)/adjust-header-depths.lua \
 		--lua-filter=$(FILTER_DIR)/prepare-info.lua \
 		--lua-filter=$(FILTER_DIR)/process-kbd.lua \
-		--lua-filter=$(FILTER_DIR)/strip-headers.lua \
-		--lua-filter=$(FILTER_DIR)/trim-headers.lua \
 		--output $@ \
 		--template $(TEMPLATE_DIR)/default.texinfo \
 		--to texinfo \
