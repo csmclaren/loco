@@ -682,6 +682,12 @@ VALIDATE          If non-nil, validate all keys used by this function
                     (describe-key kseq-t)
                   (progn
                     (setq last-command-event kseq-last)
+                    ;; NOTE Emacs handles a repeated C-u with a temporary
+                    ;; keymap.  It removes that keymap when Loco is activated,
+                    ;; so Loco must handle a repeated C-u itself.
+                    (when (and current-prefix-arg
+                               (eq binding 'universal-argument))
+                      (setq binding 'universal-argument-more))
                     (unwind-protect
                       (loco--execute-command binding)
                       (loco--log 3 "[%s.unwind]" fn-name)))))
