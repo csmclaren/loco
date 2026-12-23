@@ -446,7 +446,7 @@ VALIDATE          If non-nil, validate all keys used by this function
                                  (list key-am-quit key-am-s-cl key-am-s-co
                                        key-am-s-ex key-am-s-op)))
                (fn (lambda (key)
-                     (let ((modifiers (delq 'shift (event-modifiers key))))
+                     (let ((modifiers (remq 'shift (event-modifiers key))))
                        (not (seq-empty-p modifiers)))))
                (modified-keys (seq-filter fn all-keys)))
             (when modified-keys
@@ -533,7 +533,7 @@ VALIDATE          If non-nil, validate all keys used by this function
                     (loco--invoke-kseq-str "C-g"))
                   ;; close the assist menu
                   ((eq e-o key-am-s-cl)
-                    (setq action 'accept am-open nil))
+                    (setq action 'close am-open nil))
                   ;; collapse the assist menu
                   ((and (eq e-o key-am-s-co) am-expanded)
                     (setq am-expanded nil))
@@ -620,8 +620,8 @@ VALIDATE          If non-nil, validate all keys used by this function
                 (t
                   (setq action 'literal))))
 
-          (when (memq action '(accept double-tap literal))
-            (setq kseq-o (if (and (equal e-o key-am-s-cl)
+          (when (memq action '(accept close double-tap literal))
+            (setq kseq-o (if (and (eq action 'close)
                                   (not (seq-empty-p kseq-o))
                                   (equal (seq-elt kseq-o
                                                   (1- (seq-length kseq-o)))
@@ -1393,9 +1393,9 @@ FMT-STR is a format string, followed by ARGS as in \"format\"."
       (with-current-buffer log-buffer
         (goto-char (point-max))
         (insert message-str)
-        (when (get-buffer-window log-buffer 'visible)
-          (with-selected-window (get-buffer-window log-buffer)
-            (goto-char (point-max))))))))
+        (let ((log-window (get-buffer-window log-buffer 'visible)))
+          (when log-window
+            (set-window-point log-window (point-max))))))))
 
 ;; Logging
 ;; Private functions
@@ -1523,7 +1523,7 @@ AM-STR      The Assist Menu as a string."
                                      'face 'shadow)
                        ""))
          (kseq-p-str (if (vectorp kseq-p)
-                         (propertize (loco--format-kseq kseq-o)
+                         (propertize (loco--format-kseq kseq-p)
                                      'face 'font-lock-constant-face)
                        ""))
          (kseq-t-str (if (vectorp kseq-t) (loco--format-kseq kseq-t) ""))
