@@ -1,6 +1,6 @@
 ;;; loco.el --- Enter complex key sequences with ease!  -*- lexical-binding: t; -*-
 
-;; Copyright 2024, Chris McLaren
+;; Copyright 2024-2026, Chris McLaren
 ;; Author: Chris McLaren <csmclaren@me.com>
 ;; Maintainer: Chris McLaren <csmclaren@me.com>
 ;; Created: 2024-06-14

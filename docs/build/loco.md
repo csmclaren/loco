@@ -567,7 +567,7 @@ See the command `loco-read-kseq` in the source code to understand how the set of
 
 ## Author and copyright
 
-This project was written and copyrighted in 2024 by Chris McLaren ([@csmclaren](https://www.github.com/csmclaren)).
+This project was written and copyrighted in 2024-2026 by Chris McLaren ([@csmclaren](https://github.com/csmclaren)).
 
 ## License
 

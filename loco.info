@@ -1032,8 +1032,8 @@ File: loco.info,  Node: Author and copyright,  Next: License,  Prev: Usage,  Up:
 5 Author and copyright
 **********************
 
-This project was written and copyrighted in 2024 by Chris McLaren
-(@csmclaren (https://www.github.com/csmclaren)).
+This project was written and copyrighted in 2024-2026 by Chris McLaren
+(@csmclaren (https://github.com/csmclaren)).
 
 
 File: loco.info,  Node: License,  Next: Colophon,  Prev: Author and copyright,  Up: Top
@@ -1094,8 +1094,8 @@ Node: Using the "Easy Customization Interface"41947
 Node: Mapping Caps Lock to Control42953
 Node: Going further44505
 Node: Author and copyright45437
-Node: License45688
-Node: Colophon45964
+Node: License45689
+Node: Colophon45965
 
 End Tag Table
 

@@ -916,7 +916,7 @@ See the command @code{loco-read-kseq} in the source code to understand how the s
 
 @node Author and copyright
 @chapter Author and copyright
-This project was written and copyrighted in 2024 by Chris McLaren (@uref{https://www.github.com/csmclaren,@@csmclaren}).
+This project was written and copyrighted in 2024-2026 by Chris McLaren (@uref{https://github.com/csmclaren,@@csmclaren}).
 
 @node License
 @chapter License
