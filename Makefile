@@ -106,9 +106,9 @@ docs/build/$(NAME).texi: \
 	@mkdir -p $(@D)
 	pandoc \
 		--from gfm \
-		--lua-filter=$(FILTER_DIR)/adjust-header-depths.lua \
+		--lua-filter=$(FILTER_DIR)/raise-headers.lua \
 		--lua-filter=$(FILTER_DIR)/prepare-info.lua \
-		--lua-filter=$(FILTER_DIR)/process-kbd.lua \
+		--lua-filter=$(FILTER_DIR)/convert-kbd.lua \
 		--output $@ \
 		--template $(TEMPLATE_DIR)/default.texinfo \
 		--to texinfo \
