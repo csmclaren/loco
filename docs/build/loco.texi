@@ -117,7 +117,7 @@ To install Loco from @uref{https://melpa.org,MELPA}, follow these steps:
 
 @enumerate 
 @item
-Modify your Emacs configuration
+Modify your Emacs configuration:
 
 @itemize
 @item
@@ -160,14 +160,14 @@ To install Loco from source, follow these steps:
 
 @enumerate 
 @item
-Clone the @uref{https://github.com/csmclaren/loco,official repository} from GitHub
+Clone the @uref{https://github.com/csmclaren/loco,official repository} from GitHub:
 
 @verbatim
 git clone https://github.com/csmclaren/loco.git
 @end verbatim
 
 @item
-Modify your Emacs configuration
+Modify your Emacs configuration:
 
 @itemize
 @item

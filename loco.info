@@ -120,7 +120,7 @@ File: loco.info,  Node: From MELPA,  Next: From source,  Up: Installation
 
 To install Loco from MELPA (https://melpa.org), follow these steps:
 
-  1. Modify your Emacs configuration
+  1. Modify your Emacs configuration:
 
         • Open your Emacs init file
           (https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html)
@@ -160,11 +160,11 @@ File: loco.info,  Node: From source,  Prev: From MELPA,  Up: Installation
 To install Loco from source, follow these steps:
 
   1. Clone the official repository (https://github.com/csmclaren/loco)
-     from GitHub
+     from GitHub:
 
      git clone https://github.com/csmclaren/loco.git
 
-  2. Modify your Emacs configuration
+  2. Modify your Emacs configuration:
 
         • Open your Emacs init file
           (https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html)
@@ -1066,36 +1066,36 @@ Node: Introduction467
 Node: Examples using the default configuration2818
 Node: Installation3971
 Node: From MELPA4133
-Node: From source5397
-Node: Background6455
-Node: Keys key sequences and commands6637
-Node: How Loco is different8351
-Node: Usage9289
-Node: Enabling and disabling Loco9670
-Node: The default configuration11743
-Node: Activating Loco12117
-Node: Entering key sequences12833
-Node: Normal operation ie when the Assist Menu is closed15495
-Node: Assisted operation ie when the Assist Menu is open16791
-Node: Rock and roll18343
-Node: Persistent keys19128
-Node: Typical key sequences and their translations19989
-Node: More difficult key sequences and their translations20780
-Node: Describing commands22105
-Node: Working with which-key22929
-Node: Standard configurations23589
-Node: Details24473
-Node: Summary35154
-Node: Repeating commands37364
-Node: Working with physical modifier keys38026
-Node: Considerations when using a terminal38664
-Node: Customization41582
-Node: Using the "Easy Customization Interface"41978
-Node: Mapping Caps Lock to Control42984
-Node: Going further44536
-Node: Author and copyright45468
-Node: License45719
-Node: Colophon45995
+Node: From source5398
+Node: Background6458
+Node: Keys key sequences and commands6640
+Node: How Loco is different8354
+Node: Usage9292
+Node: Enabling and disabling Loco9673
+Node: The default configuration11746
+Node: Activating Loco12120
+Node: Entering key sequences12836
+Node: Normal operation ie when the Assist Menu is closed15498
+Node: Assisted operation ie when the Assist Menu is open16794
+Node: Rock and roll18346
+Node: Persistent keys19131
+Node: Typical key sequences and their translations19992
+Node: More difficult key sequences and their translations20783
+Node: Describing commands22108
+Node: Working with which-key22932
+Node: Standard configurations23592
+Node: Details24476
+Node: Summary35157
+Node: Repeating commands37367
+Node: Working with physical modifier keys38029
+Node: Considerations when using a terminal38667
+Node: Customization41585
+Node: Using the "Easy Customization Interface"41981
+Node: Mapping Caps Lock to Control42987
+Node: Going further44539
+Node: Author and copyright45471
+Node: License45722
+Node: Colophon45998
 
 End Tag Table
 

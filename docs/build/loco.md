@@ -81,7 +81,7 @@ The default configuration is not the only way to use Loco, it is one of a set of
 
 To install Loco from [MELPA](https://melpa.org), follow these steps:
 
-1.  Modify your Emacs configuration
+1.  Modify your Emacs configuration:
 
     - Open your [Emacs init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) and add the following:
 
@@ -115,13 +115,13 @@ To install Loco from [MELPA](https://melpa.org), follow these steps:
 
 To install Loco from source, follow these steps:
 
-1.  Clone the [official repository](https://github.com/csmclaren/loco) from GitHub
+1.  Clone the [official repository](https://github.com/csmclaren/loco) from GitHub:
 
     ``` sh
     git clone https://github.com/csmclaren/loco.git
     ```
 
-2.  Modify your Emacs configuration
+2.  Modify your Emacs configuration:
 
     - Open your [Emacs init file](https://www.gnu.org/software/emacs/manual/html_node/emacs/Init-File.html) and add the following, making sure to replace `/path/to/loco` with the path to your cloned repository:
 
