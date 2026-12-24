@@ -64,11 +64,11 @@ Once activated, you can type any key sequence, taking advantage of the
 following special keys to help you avoid pressing any physical modifier
 keys:
 
-   • ‘j’ to apply the modifier ‘Control’ to the next non‑special key;
-   • ‘k’ to apply the modifier ‘Meta’ to the next non‑special key; or
+   • ‘j’ to apply the modifier ‘Control’ to the next non-special key;
+   • ‘k’ to apply the modifier ‘Meta’ to the next non-special key; or
    • ‘l’ to open a menu that includes options to:
         • apply other modifiers (for example, ‘Alt’, ‘Hyper’, or
-          ‘Super’) to the next non‑special key; or
+          ‘Super’) to the next non-special key; or
         • enter the special keys themselves as the literal characters
           _j_, _k_, or _l_.
 
@@ -1063,39 +1063,39 @@ as these.
 Tag Table:
 Node: Top188
 Node: Introduction467
-Node: Examples using the default configuration2818
-Node: Installation3971
-Node: From MELPA4133
-Node: From source5398
-Node: Background6458
-Node: Keys key sequences and commands6640
-Node: How Loco is different8354
-Node: Usage9292
-Node: Enabling and disabling Loco9673
-Node: The default configuration11746
-Node: Activating Loco12120
-Node: Entering key sequences12836
-Node: Normal operation ie when the Assist Menu is closed15498
-Node: Assisted operation ie when the Assist Menu is open16794
-Node: Rock and roll18346
-Node: Persistent keys19131
-Node: Typical key sequences and their translations19992
-Node: More difficult key sequences and their translations20783
-Node: Describing commands22108
-Node: Working with which-key22932
-Node: Standard configurations23592
-Node: Details24476
-Node: Summary35157
-Node: Repeating commands37339
-Node: Working with physical modifier keys38001
-Node: Considerations when using a terminal38639
-Node: Customization41557
-Node: Using the "Easy Customization Interface"41953
-Node: Mapping Caps Lock to Control42959
-Node: Going further44511
-Node: Author and copyright45443
-Node: License45694
-Node: Colophon45970
+Node: Examples using the default configuration2812
+Node: Installation3965
+Node: From MELPA4127
+Node: From source5392
+Node: Background6452
+Node: Keys key sequences and commands6634
+Node: How Loco is different8348
+Node: Usage9286
+Node: Enabling and disabling Loco9667
+Node: The default configuration11740
+Node: Activating Loco12114
+Node: Entering key sequences12830
+Node: Normal operation ie when the Assist Menu is closed15492
+Node: Assisted operation ie when the Assist Menu is open16788
+Node: Rock and roll18340
+Node: Persistent keys19125
+Node: Typical key sequences and their translations19986
+Node: More difficult key sequences and their translations20777
+Node: Describing commands22102
+Node: Working with which-key22926
+Node: Standard configurations23586
+Node: Details24470
+Node: Summary35151
+Node: Repeating commands37333
+Node: Working with physical modifier keys37995
+Node: Considerations when using a terminal38633
+Node: Customization41551
+Node: Using the "Easy Customization Interface"41947
+Node: Mapping Caps Lock to Control42953
+Node: Going further44505
+Node: Author and copyright45437
+Node: License45688
+Node: Colophon45964
 
 End Tag Table
 

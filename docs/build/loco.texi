@@ -47,14 +47,14 @@ Once activated, you can type any key sequence, taking advantage of the following
 
 @itemize
 @item
-@kbd{j} to apply the modifier @kbd{Control} to the next non‑special key;
+@kbd{j} to apply the modifier @kbd{Control} to the next non-special key;
 @item
-@kbd{k} to apply the modifier @kbd{Meta} to the next non‑special key; or
+@kbd{k} to apply the modifier @kbd{Meta} to the next non-special key; or
 @item
 @kbd{l} to open a menu that includes options to:
 @itemize
 @item
-apply other modifiers (for example, @kbd{Alt}, @kbd{Hyper}, or @kbd{Super}) to the next non‑special key; or
+apply other modifiers (for example, @kbd{Alt}, @kbd{Hyper}, or @kbd{Super}) to the next non-special key; or
 @item
 enter the special keys themselves as the literal characters @emph{j}, @emph{k}, or @emph{l}.
 @end itemize
