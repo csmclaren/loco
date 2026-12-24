@@ -1,11 +1,11 @@
-;;; check-headers.el --- Validate .el headers against expected values
-;;; (URL then Version) -*- lexical-binding: t; -*-
+;;; check-headers.el --- Validate .el headers against expected values  -*- lexical-binding: t; -*-
+
+;;; Commentary:
 
 ;; Usage (from any shell or build tool):
-;;   FILE="path/to/file.el" \
-;;   URL="https://example.com/repo" \
-;;   VERSION="1.0.0" \
-;;     emacs -Q --batch -l lisp-mnt -l path/to/check-headers.el
+;; - Set the environment variables FILE (path/to/file.el),
+;;   URL (https://example.com/repo), and VERSION (1.0.0).
+;; - Run `emacs -Q --batch -l lisp-mnt -l path/to/check-headers.el'.
 ;;
 ;; Notes:
 ;; - Only the `URL:` and `Version:` headers are considered.
@@ -17,11 +17,13 @@
 ;; - 0: all requested checks passed.
 ;; - 1: an error occurred (file or header missing, or header mismatch).
 
+;;; Code:
+
 (require 'lisp-mnt)
 (require 'subr-x)
 
 (defun check-headers--fatal (fmt &rest args)
-  "Print a formatted error and exit Emacs with status 1."
+  "Print an error, formatted from FMT and ARGS, and exit Emacs with status 1."
   (princ (apply #'format (concat "ERROR: " fmt "\n") args) t)
   (kill-emacs 1))
 
