@@ -1662,7 +1662,8 @@ element, otherwise return nil."
 
 (defun loco--hide-which-key-popup ()
   "Hide the popup shown by `which-key-mode', if any."
-  (when (bound-and-true-p which-key-mode)
+  (when (and (bound-and-true-p which-key-mode)
+             (fboundp 'which-key--hide-popup))
     (which-key--hide-popup)))
 
 ;; Provision this feature
