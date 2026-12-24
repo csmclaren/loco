@@ -480,16 +480,16 @@ These allow one to use Loco beyond what is provided by the default configuration
 
 | Name | Activate | Apply <kbd>Control</kbd> | Apply <kbd>Meta</kbd> | O | E & C | S | DT |
 |----|----|:--:|:--:|:--:|:--:|:--:|:--:|
-| `shift-return-jk` | <kbd>S‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `control-return-jk` | <kbd>C‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `super-return-jk` | <kbd>s‑\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
-| `shift-return-cp` | <kbd>S‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `control-return-cp` | <kbd>C‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `super-return-cp` | <kbd>s‑\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
-| `control-jk` | <kbd>C‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
-| `super-jk` | <kbd>s‑j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
-| `control-cp` | <kbd>C‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C‑.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
-| `super-cp` | <kbd>s‑,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s‑.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
+| `shift-return-jk` | <kbd>S-\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `control-return-jk` | <kbd>C-\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `super-return-jk` | <kbd>s-\<return\></kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> |  |  |
+| `shift-return-cp` | <kbd>S-\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `control-return-cp` | <kbd>C-\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `super-return-cp` | <kbd>s-\<return\></kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> |  |  |
+| `control-jk` | <kbd>C-j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C-k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
+| `super-jk` | <kbd>s-j</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s-k</kbd> and apply <kbd>Meta</kbd> | <kbd>j</kbd> | <kbd>k</kbd> | <kbd>l</kbd> | <kbd>;</kbd> | ✔︎ |  |
+| `control-cp` | <kbd>C-,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>C-.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
+| `super-cp` | <kbd>s-,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>s-.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ |  |
 | `double-tap-cp` | <kbd>,</kbd> and apply <kbd>Control</kbd>, <br> <kbd>.</kbd> and apply <kbd>Meta</kbd> | <kbd>,</kbd> | <kbd>.</kbd> | <kbd>m</kbd> | <kbd>/</kbd> | ✔︎ | ✔︎ |
 
 - O: Open the Assist Menu

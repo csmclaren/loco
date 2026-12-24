@@ -703,7 +703,7 @@ Fortunately, we can use the Assist Menu for this. @kbd{C-,} and @kbd{M-.} can be
 
 @node Summary
 @subsection Summary
-@multitable {@code{control-return-cp}} {@kbd{s‑,} and apply @kbd{Control}, @kbd{s‑.} and apply @kbd{Meta}} {Apply @kbd{Control}} {Apply @kbd{Meta}} {@kbd{m}} {@kbd{/}} {✔︎} {✔︎} 
+@multitable {@code{control-return-cp}} {@kbd{s-,} and apply @kbd{Control}, @kbd{s-.} and apply @kbd{Meta}} {Apply @kbd{Control}} {Apply @kbd{Meta}} {@kbd{m}} {@kbd{/}} {✔︎} {✔︎} 
 @headitem 
 Name
  @tab Activate
@@ -715,7 +715,7 @@ Name
  @tab DT
 @item 
 @code{shift-return-jk}
- @tab @kbd{S‑<return>}
+ @tab @kbd{S-<return>}
  @tab @kbd{j}
  @tab @kbd{k}
  @tab @kbd{l}
@@ -724,7 +724,7 @@ Name
  @tab 
 @item 
 @code{control-return-jk}
- @tab @kbd{C‑<return>}
+ @tab @kbd{C-<return>}
  @tab @kbd{j}
  @tab @kbd{k}
  @tab @kbd{l}
@@ -733,7 +733,7 @@ Name
  @tab 
 @item 
 @code{super-return-jk}
- @tab @kbd{s‑<return>}
+ @tab @kbd{s-<return>}
  @tab @kbd{j}
  @tab @kbd{k}
  @tab @kbd{l}
@@ -742,7 +742,7 @@ Name
  @tab 
 @item 
 @code{shift-return-cp}
- @tab @kbd{S‑<return>}
+ @tab @kbd{S-<return>}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}
@@ -751,7 +751,7 @@ Name
  @tab 
 @item 
 @code{control-return-cp}
- @tab @kbd{C‑<return>}
+ @tab @kbd{C-<return>}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}
@@ -760,7 +760,7 @@ Name
  @tab 
 @item 
 @code{super-return-cp}
- @tab @kbd{s‑<return>}
+ @tab @kbd{s-<return>}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}
@@ -769,7 +769,7 @@ Name
  @tab 
 @item 
 @code{control-jk}
- @tab @kbd{C‑j} and apply @kbd{Control}, @kbd{C‑k} and apply @kbd{Meta}
+ @tab @kbd{C-j} and apply @kbd{Control}, @kbd{C-k} and apply @kbd{Meta}
  @tab @kbd{j}
  @tab @kbd{k}
  @tab @kbd{l}
@@ -778,7 +778,7 @@ Name
  @tab 
 @item 
 @code{super-jk}
- @tab @kbd{s‑j} and apply @kbd{Control}, @kbd{s‑k} and apply @kbd{Meta}
+ @tab @kbd{s-j} and apply @kbd{Control}, @kbd{s-k} and apply @kbd{Meta}
  @tab @kbd{j}
  @tab @kbd{k}
  @tab @kbd{l}
@@ -787,7 +787,7 @@ Name
  @tab 
 @item 
 @code{control-cp}
- @tab @kbd{C‑,} and apply @kbd{Control}, @kbd{C‑.} and apply @kbd{Meta}
+ @tab @kbd{C-,} and apply @kbd{Control}, @kbd{C-.} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}
@@ -796,7 +796,7 @@ Name
  @tab 
 @item 
 @code{super-cp}
- @tab @kbd{s‑,} and apply @kbd{Control}, @kbd{s‑.} and apply @kbd{Meta}
+ @tab @kbd{s-,} and apply @kbd{Control}, @kbd{s-.} and apply @kbd{Meta}
  @tab @kbd{,}
  @tab @kbd{.}
  @tab @kbd{m}

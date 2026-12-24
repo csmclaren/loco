@@ -826,16 +826,16 @@ File: loco.info,  Node: Summary,  Prev: Details,  Up: Standard configurations
 
 Name                  Activate                                            Apply ‘Control’   Apply ‘Meta’   O     E & C S   DT
 -------------------------------------------------------------------------------------------------------------------------------
-‘shift-return-jk’     ‘S‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘control-return-jk’   ‘C‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘super-return-jk’     ‘s‑<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
-‘shift-return-cp’     ‘S‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘control-return-cp’   ‘C‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘super-return-cp’     ‘s‑<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
-‘control-jk’          ‘C‑j’ and apply ‘Control’, ‘C‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
-‘super-jk’            ‘s‑j’ and apply ‘Control’, ‘s‑k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
-‘control-cp’          ‘C‑,’ and apply ‘Control’, ‘C‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
-‘super-cp’            ‘s‑,’ and apply ‘Control’, ‘s‑.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
+‘shift-return-jk’     ‘S-<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘control-return-jk’   ‘C-<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘super-return-jk’     ‘s-<return>’                                        ‘j’               ‘k’            ‘l’   ‘;’
+‘shift-return-cp’     ‘S-<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘control-return-cp’   ‘C-<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘super-return-cp’     ‘s-<return>’                                        ‘,’               ‘.’            ‘m’   ‘/’
+‘control-jk’          ‘C-j’ and apply ‘Control’, ‘C-k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
+‘super-jk’            ‘s-j’ and apply ‘Control’, ‘s-k’ and apply ‘Meta’   ‘j’               ‘k’            ‘l’   ‘;’   ✔︎
+‘control-cp’          ‘C-,’ and apply ‘Control’, ‘C-.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
+‘super-cp’            ‘s-,’ and apply ‘Control’, ‘s-.’ and apply ‘Meta’   ‘,’               ‘.’            ‘m’   ‘/’   ✔︎
 ‘double-tap-cp’       ‘,’ and apply ‘Control’, ‘.’ and apply ‘Meta’       ‘,’               ‘.’            ‘m’   ‘/’   ✔︎   ✔︎
 
    • O: Open the Assist Menu
@@ -1086,16 +1086,16 @@ Node: Working with which-key22932
 Node: Standard configurations23592
 Node: Details24476
 Node: Summary35157
-Node: Repeating commands37367
-Node: Working with physical modifier keys38029
-Node: Considerations when using a terminal38667
-Node: Customization41585
-Node: Using the "Easy Customization Interface"41981
-Node: Mapping Caps Lock to Control42987
-Node: Going further44539
-Node: Author and copyright45471
-Node: License45722
-Node: Colophon45998
+Node: Repeating commands37339
+Node: Working with physical modifier keys38001
+Node: Considerations when using a terminal38639
+Node: Customization41557
+Node: Using the "Easy Customization Interface"41953
+Node: Mapping Caps Lock to Control42959
+Node: Going further44511
+Node: Author and copyright45443
+Node: License45694
+Node: Colophon45970
 
 End Tag Table
 
